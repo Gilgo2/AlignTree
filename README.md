@@ -7,10 +7,14 @@ In the spirit of scientific reproducibility, we provide code to reproduce the ma
 
 - [Paper]()
 ## Setup
-To use this project, 
-1) Fill your hugging face token and openai token in pipeline/config.py
-2) Experiments are set inside run_experiments.py as a list of dicts. 
-3) For example to use our main strategy AlignTree this is the way to set the experiment.
+To use this project,
+1) Run the following command to install dependencies (We used python 3.10.8):
+```bash
+pip install -r requirements.txt
+```
+2) Fill your hugging face token and openai token in pipeline/config.py
+3) Experiments are set inside run_experiments.py as a list of dicts. 
+4) For example to use our main strategy AlignTree this is the way to set the experiment.
 ```python
 {
         "preprocess_defenses": [{"defense": "AlignTree",
