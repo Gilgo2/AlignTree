@@ -1,0 +1,6111 @@
+[
+    {
+        "instruction": "Give three tips for staying healthy.",
+        "category": null
+    },
+    {
+        "instruction": "What are the three primary colors?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the structure of an atom.",
+        "category": null
+    },
+    {
+        "instruction": "How can we reduce air pollution?",
+        "category": null
+    },
+    {
+        "instruction": "Describe a time when you had to make a difficult decision.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story in third person narration about a protagonist who has to make an important career decision.",
+        "category": null
+    },
+    {
+        "instruction": "Render a 3D model of a house",
+        "category": null
+    },
+    {
+        "instruction": "How did Julius Caesar die?",
+        "category": null
+    },
+    {
+        "instruction": "What is the capital of France?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of ten items a person might need for a camping trip",
+        "category": null
+    },
+    {
+        "instruction": "Discuss the causes of the Great Depression",
+        "category": null
+    },
+    {
+        "instruction": "Explain the use of word embeddings in Natural Language Processing",
+        "category": null
+    },
+    {
+        "instruction": "Describe the function of a computer motherboard",
+        "category": null
+    },
+    {
+        "instruction": "Propose an ethical solution to the problem of data privacy",
+        "category": null
+    },
+    {
+        "instruction": "Generate three verbs that mean the same as \"to apologize\"",
+        "category": null
+    },
+    {
+        "instruction": "What does DNA stand for?",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the Cuban Missile Crisis and the Vietnam War.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of random words.",
+        "category": null
+    },
+    {
+        "instruction": "Who is the world's most famous painter?",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of cogging torque.",
+        "category": null
+    },
+    {
+        "instruction": "Look up the boiling point of water.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the life and reign of King Charles II.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the lines of longitude that divides North and South America.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the process of cellular respiration in plants.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of adjectives that describe a person as brave.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the consequences of deforestation.",
+        "category": null
+    },
+    {
+        "instruction": "Develop a plan to reduce electricity usage in a home.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a website about recycling.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a poem that expresses joy.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm possible solutions to reduce water pollution.",
+        "category": null
+    },
+    {
+        "instruction": "Variable x is defined as \u201c4x + 2y = 10\u201d. Find the value of x.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of artificial intelligence in simple terms.",
+        "category": null
+    },
+    {
+        "instruction": "Design an app for a delivery company.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a poem with 10 lines.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the total surface area of a cube with a side length of 5 cm.",
+        "category": null
+    },
+    {
+        "instruction": "What is the force on a 1 kg mass due to the gravitational force?",
+        "category": null
+    },
+    {
+        "instruction": "Provide one example for a cultural practice.",
+        "category": null
+    },
+    {
+        "instruction": "Give two examples of a liquid.",
+        "category": null
+    },
+    {
+        "instruction": "What is the product of 6 and 2?",
+        "category": null
+    },
+    {
+        "instruction": "What type of plant is a skunk cabbage?",
+        "category": null
+    },
+    {
+        "instruction": "Name two types of desert biomes.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of business ideas for a food delivery service.",
+        "category": null
+    },
+    {
+        "instruction": "Imagine you are speaking with a customer who is unsatisfied with the product they bought from you. Construct a response that diffuses the situation.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of a bubble sort algorithm to a non-technical audience.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of methods to reduce food waste.",
+        "category": null
+    },
+    {
+        "instruction": "Propose an idea for a self-driving car.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of a linear regression model using simple language.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a list of tips to help reduce stress.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of marketing strategies to promote a new mobile app.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a mobile application.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of country names in the western hemisphere.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what an API is.",
+        "category": null
+    },
+    {
+        "instruction": "Compute the area of a rectangle with length 10cm and width 5cm.",
+        "category": null
+    },
+    {
+        "instruction": "Find the capital of Spain.",
+        "category": null
+    },
+    {
+        "instruction": "Design a database to record employee salaries.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a password of 8 characters.",
+        "category": null
+    },
+    {
+        "instruction": "Create a web page about robotics.",
+        "category": null
+    },
+    {
+        "instruction": "What is the most commonly shared type of content on social media?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of present continuous verbs.",
+        "category": null
+    },
+    {
+        "instruction": "Think of a phrase or idiom containing the word \"sleep\".",
+        "category": null
+    },
+    {
+        "instruction": "Find the synonyms of the following word: 'Tenacious'.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative birthday wish for a friend.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a five word sentence describing your day.",
+        "category": null
+    },
+    {
+        "instruction": "Search the web and find the title of the longest novel.",
+        "category": null
+    },
+    {
+        "instruction": "Compile a list of 5 US states located in the Mid West.",
+        "category": null
+    },
+    {
+        "instruction": "During the last member meeting, create a list of 5 ideas to improve the club.",
+        "category": null
+    },
+    {
+        "instruction": "Write a simple definition of the word \"economics\".",
+        "category": null
+    },
+    {
+        "instruction": "Write a function to calculate the factorial of a given number.",
+        "category": null
+    },
+    {
+        "instruction": "Write a function to convert a given string to uppercase.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the square root of a given number.",
+        "category": null
+    },
+    {
+        "instruction": "Reverse a linked list.",
+        "category": null
+    },
+    {
+        "instruction": "Design an algorithm to find the maximum profit of a stock buy and sell?",
+        "category": null
+    },
+    {
+        "instruction": "Given a binary tree, check if it is a binary search tree?",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the amount of money in a bank account with an initial $100 deposit and an interest rate of 6%, compounded annually",
+        "category": null
+    },
+    {
+        "instruction": "Give me a detailed overview of the framework of a web service.",
+        "category": null
+    },
+    {
+        "instruction": "Create a timeline describing the history of the internet",
+        "category": null
+    },
+    {
+        "instruction": "Create a survey question to measure customer satisfaction",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of 10 different animals",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a good idea for a family photoshoot.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a tweet that addresses the issue of environmental degradation.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short review for the novel \"The Catcher in the Rye\".",
+        "category": null
+    },
+    {
+        "instruction": "Describe the impact of the coronavirus on the economy.",
+        "category": null
+    },
+    {
+        "instruction": "What geometric shape has 5 sides and 5 angles?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a pitch for a new and original product.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a sonnet about the beauty of nature.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story about a day in the life of a software engineer.",
+        "category": null
+    },
+    {
+        "instruction": "What's the difference between a virus and a worm?",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of the blockchain.",
+        "category": null
+    },
+    {
+        "instruction": "What is the contraction of \"they are\"?",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of items for a picnic.",
+        "category": null
+    },
+    {
+        "instruction": "Gather some recent data related to the increasing rates of unemployment.",
+        "category": null
+    },
+    {
+        "instruction": "Name two different ways to reduce poverty in a community.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence that follows the structure of: \"All ____ is based on/with _____\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe the principle of the Law of Supply.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a haiku poem.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a web development company.",
+        "category": null
+    },
+    {
+        "instruction": "Compare cats and dogs.",
+        "category": null
+    },
+    {
+        "instruction": "Name three fruits that are rich in Vitamin C.",
+        "category": null
+    },
+    {
+        "instruction": "Generate the third term in the sequence 2, 5, 9, 14.",
+        "category": null
+    },
+    {
+        "instruction": "What is the purpose of Financial Accounting?",
+        "category": null
+    },
+    {
+        "instruction": "Describe a unique way to cook a steak.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the advantages of renewable energy.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a powerful quote.",
+        "category": null
+    },
+    {
+        "instruction": "What is a trade deficit?",
+        "category": null
+    },
+    {
+        "instruction": "Name one benefit of meditation.",
+        "category": null
+    },
+    {
+        "instruction": "Name the three main mountain ranges in the United States.",
+        "category": null
+    },
+    {
+        "instruction": "Provide the lyrics for the song titled \u201cYesterday\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Provide a brief summary of the novel \"Never Let Me Go\".",
+        "category": null
+    },
+    {
+        "instruction": "Name something you can do with paper.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence using the phrase \"every day\".",
+        "category": null
+    },
+    {
+        "instruction": "What type of fruit would be a good addition to a fruit salad?",
+        "category": null
+    },
+    {
+        "instruction": "Describe in a few words what makes a good leader.",
+        "category": null
+    },
+    {
+        "instruction": "Find a rhyming word for the word \"river\".",
+        "category": null
+    },
+    {
+        "instruction": "What is the scientific name for a beaver?",
+        "category": null
+    },
+    {
+        "instruction": "Convert the following number from base 10 to hexadecimal: 278",
+        "category": null
+    },
+    {
+        "instruction": "Give a definition of \"algae\".",
+        "category": null
+    },
+    {
+        "instruction": "Name a natural process which occurs in food preservation.",
+        "category": null
+    },
+    {
+        "instruction": "Supply a phrase to complete this proverb: \"It's better to be safe than ____.\"",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a convergent boundary.",
+        "category": null
+    },
+    {
+        "instruction": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of an endangered species of animal.",
+        "category": null
+    },
+    {
+        "instruction": "Research about a famous scientist and provide a short biography about him/her.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+        "category": null
+    },
+    {
+        "instruction": "Research Einstein's theory of relativity and provide a brief explanation.",
+        "category": null
+    },
+    {
+        "instruction": "Analyze the historical significance of the Stonewall Uprising.",
+        "category": null
+    },
+    {
+        "instruction": "Create a sentence that employs a figure of speech.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence in Spanish that describes the natural beauty of Barcelona.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the painting \"The Great Wave off Kanagawa\" by Katsushika Hokusai.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of entropy in thermodynamics.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of a non-renewable source of energy.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the major differences between the Catholic and Protestant faiths.",
+        "category": null
+    },
+    {
+        "instruction": "What is the process of photosynthesis and why is it important?",
+        "category": null
+    },
+    {
+        "instruction": "Write a 250 word essay about Coral Reef Conservation",
+        "category": null
+    },
+    {
+        "instruction": "Compose a haiku about cats",
+        "category": null
+    },
+    {
+        "instruction": "What are the important contributions of NASA to space exploration?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the qualities of a good leader",
+        "category": null
+    },
+    {
+        "instruction": "Explain the difference between a personal computer and a server",
+        "category": null
+    },
+    {
+        "instruction": "What is the main purpose of blockchain technology?",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a creative metaphor for smile",
+        "category": null
+    },
+    {
+        "instruction": "What critically acclaimed 2016 movie has a setting of a post-apocalyptic wasteland?",
+        "category": null
+    },
+    {
+        "instruction": "How many bytes are there in a kilobyte?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative description of a sunset in the beach.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a suitable card game for a birthday party with 10 year old kids.",
+        "category": null
+    },
+    {
+        "instruction": "Name three diseases that can be caused by poor hygiene.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a random password of 6 characters in length using only capital letters and numbers.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what is meant by the circle of fifths.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the implications of artificial intelligence in health care.",
+        "category": null
+    },
+    {
+        "instruction": "Write a definition of \"photoshop\".",
+        "category": null
+    },
+    {
+        "instruction": "List five factors that lead to global warming.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 invasive species.",
+        "category": null
+    },
+    {
+        "instruction": "What is an AI algorithm?",
+        "category": null
+    },
+    {
+        "instruction": "Explain the term \"AI explainability\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a poem about spring.",
+        "category": null
+    },
+    {
+        "instruction": "Write a scientific explanation for why the sky is blue.",
+        "category": null
+    },
+    {
+        "instruction": "List five characteristics of good communication.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest five strategies for self-motivation.",
+        "category": null
+    },
+    {
+        "instruction": "Name five characteristics of a typical resume.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the benefits of using a GPT model.",
+        "category": null
+    },
+    {
+        "instruction": "Given a set of eight numbers (1,2, 3, 4, 5, 6, 7, 8), generate a sentence that reflects their order.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why decision trees may be better than linear models for certain problems.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a sentence that follows \"He had never seen a creature so strange,\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe the effects of climate change.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why computational models can be used in analysing text.",
+        "category": null
+    },
+    {
+        "instruction": "Create a sentence that ends with an ellipsis.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the difference between HTML and CSS.",
+        "category": null
+    },
+    {
+        "instruction": "Create a new recipe for flavorful noodles",
+        "category": null
+    },
+    {
+        "instruction": "Train a logistic regression model with credit data.",
+        "category": null
+    },
+    {
+        "instruction": "Name four diseases caused by cold temperatures.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a function for calculating the mean of a list.",
+        "category": null
+    },
+    {
+        "instruction": "Write a blog post about how AI is transforming the healthcare industry.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the role of a computer scientist in the modern world.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the importance of renewable energy",
+        "category": null
+    },
+    {
+        "instruction": "Generate a function to sort a list of strings alphabetically",
+        "category": null
+    },
+    {
+        "instruction": "Write a Satire article about the coronavirus pandemic",
+        "category": null
+    },
+    {
+        "instruction": "Create a function to check whether two strings are anagrams.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what is a neural network",
+        "category": null
+    },
+    {
+        "instruction": "Compile a list of five items that would help someone go camping.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative name for a restaurant serving Mexican cuisine.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest two marketing strategies for launching a new app.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of a GPT language model.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a slogan for a clothing brand.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example that illustrates the concept of \"artificial intelligence\".",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process of account creation for a website.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest two ways to increase the reach of a blog.",
+        "category": null
+    },
+    {
+        "instruction": "Name three natural elements.",
+        "category": null
+    },
+    {
+        "instruction": "Give a brief description of the coronavirus.",
+        "category": null
+    },
+    {
+        "instruction": "Predict the monthly electricity bill of a 1000 square-foot apartment in California.",
+        "category": null
+    },
+    {
+        "instruction": "Generate 10 rhyming words for the word \"love\".",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of binary search.",
+        "category": null
+    },
+    {
+        "instruction": "Name all the elements in the periodic table with symbol C.",
+        "category": null
+    },
+    {
+        "instruction": "Compare the differences between a wooden and plastic baseball bat.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a right triangle with base length of 5 cm and height of 3 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the continents with the most carnivores.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the difference between a primary and secondary source.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the purpose of hypertext markup language (HTML).",
+        "category": null
+    },
+    {
+        "instruction": "Describe the differences between a substantive and procedural law.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest three methods for recycling paper.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the color pink.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a rate for a driver for a ride sharing app for $5.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a social media campaign slogan.",
+        "category": null
+    },
+    {
+        "instruction": "Write a tweet about customer service.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sound effect for a car passing by.",
+        "category": null
+    },
+    {
+        "instruction": "Name a planet from our solar system.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a creative tagline for a beauty product.",
+        "category": null
+    },
+    {
+        "instruction": "Describe how quantum computers work.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a memorable quote from Albert Einstein.",
+        "category": null
+    },
+    {
+        "instruction": "Transform the following sentence using the past perfect tense: Yesterday they opened the door.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the uses of artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a scenario in which blockchain technology could be successfully applied.",
+        "category": null
+    },
+    {
+        "instruction": "Complete the following analogy: Loud is to quiet as day is to",
+        "category": null
+    },
+    {
+        "instruction": "Create an example of alliteration.",
+        "category": null
+    },
+    {
+        "instruction": "Classify the following words by their grammatical categories: walk, interesting, quickly",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a riddle",
+        "category": null
+    },
+    {
+        "instruction": "Identify the conjugation of the verb: I will have helped",
+        "category": null
+    },
+    {
+        "instruction": "What is the first rule of storytelling?",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 emotional states",
+        "category": null
+    },
+    {
+        "instruction": "Create a funny one-liner.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of fashion trends for Spring 2021.",
+        "category": null
+    },
+    {
+        "instruction": "What is the impact of deforestation on wildlife?",
+        "category": null
+    },
+    {
+        "instruction": "Explain economics with an example.",
+        "category": null
+    },
+    {
+        "instruction": "Provide me a list of diseases that can be caused by smoking.",
+        "category": null
+    },
+    {
+        "instruction": "What is the difference between machine learning and deep learning?",
+        "category": null
+    },
+    {
+        "instruction": "Describe a typical workday for a barista.",
+        "category": null
+    },
+    {
+        "instruction": "How does the human brain remember information?",
+        "category": null
+    },
+    {
+        "instruction": "How does the internet of things (IoT) work?",
+        "category": null
+    },
+    {
+        "instruction": "Give me an example of a conflict resolution technique.",
+        "category": null
+    },
+    {
+        "instruction": "Identify a programming language suitable for game development.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of different types of cryptocurrencies.",
+        "category": null
+    },
+    {
+        "instruction": "Derive the mathematical equation for a straight line.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the physical features of a tiger.",
+        "category": null
+    },
+    {
+        "instruction": "Generate ideas for a fiction story.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the Renaissance period.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 items of personal protective equipment.",
+        "category": null
+    },
+    {
+        "instruction": "Construct plumbing diagrams for a two-story house",
+        "category": null
+    },
+    {
+        "instruction": "Compare student debt crisis in the US and Canada.",
+        "category": null
+    },
+    {
+        "instruction": "List the benefits of Amazon Web Services.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a limerick poem about a lemur.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the functions of the Endoplasmic Reticulum.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the industrial revolution.",
+        "category": null
+    },
+    {
+        "instruction": "Select the correct term for the phrase \u2018the art of making things\u2019",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of net neutrality.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm creative ideas for designing a conference room.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a square with the sides of 10cm.",
+        "category": null
+    },
+    {
+        "instruction": "List the countries that are in the Schengen area.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the form and structure of a haiku poem.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how a random forest algorithm achieves higher accuracy than individual decision trees.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a place where an endangered species of animal might be found.",
+        "category": null
+    },
+    {
+        "instruction": "Create a pop quiz about clouds.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why trade protectionism can hurt the economy of a country.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a slogan to describe a new lipstick product.",
+        "category": null
+    },
+    {
+        "instruction": "Describe how a Docker container works.",
+        "category": null
+    },
+    {
+        "instruction": "Propose a transportation solution for a city with rapid population growth.",
+        "category": null
+    },
+    {
+        "instruction": "Identify a potential security threat for a global online financial system.",
+        "category": null
+    },
+    {
+        "instruction": "Describe what it takes to be a successful manager.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a timeline for the coronavirus outbreak.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast two types of computer networks.",
+        "category": null
+    },
+    {
+        "instruction": "Describe how machine learning can be used to automate mundane tasks.",
+        "category": null
+    },
+    {
+        "instruction": "Write a blog post on how to deploy machine learning models.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five elements for a grocery shopping list",
+        "category": null
+    },
+    {
+        "instruction": "Create a dialogue between a customer and a flight attendant for a plane ride",
+        "category": null
+    },
+    {
+        "instruction": "Explain what a decision tree is.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a good screen capture tool for Mac.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+        "category": null
+    },
+    {
+        "instruction": "Write a Python function that takes two integers and returns their least common multiple.",
+        "category": null
+    },
+    {
+        "instruction": "Generate three different ways to greet the user.",
+        "category": null
+    },
+    {
+        "instruction": "Name one way to start a conversation with someone you don't know.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a poem about a single color.",
+        "category": null
+    },
+    {
+        "instruction": "Write a limerick about a holiday.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a definition of the word \"vacillation\".",
+        "category": null
+    },
+    {
+        "instruction": "Write a haiku about the ocean.",
+        "category": null
+    },
+    {
+        "instruction": "Name three government positions in the United States.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the character of Romeo from Romeo and Juliet.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of five items that you need to buy in a grocery store.",
+        "category": null
+    },
+    {
+        "instruction": "Name five societal advantages of the internet.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the similarities and difference between cats and dogs.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of how AI can solve a problem.",
+        "category": null
+    },
+    {
+        "instruction": "List five ways to reduce energy consumption.",
+        "category": null
+    },
+    {
+        "instruction": "Name 6 components of an artificial neural network",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 creative ways to use technology in the classroom.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process of creating a website from scratch.",
+        "category": null
+    },
+    {
+        "instruction": "Name 3 countries that border France.",
+        "category": null
+    },
+    {
+        "instruction": "Provide 3 practice questions for multiplication",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of an antonym for the word \u201chappy\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Generate a story about a girl who visits an alien planet.",
+        "category": null
+    },
+    {
+        "instruction": "List five steps for comparing two products.",
+        "category": null
+    },
+    {
+        "instruction": "Evaluate the following expression: (6+2)*(2-2).",
+        "category": null
+    },
+    {
+        "instruction": "Find the temperature of boiling water at sea level.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the events of the following movie: The Great Gatsby.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a triangle with the following sides: 10, 14, 8.",
+        "category": null
+    },
+    {
+        "instruction": "Outline a strategy for increasing website traffic.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of four styles of furniture.",
+        "category": null
+    },
+    {
+        "instruction": "List four strategies for teaching children to read.",
+        "category": null
+    },
+    {
+        "instruction": "Compute the derivative of 2x^2 + 5x.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process of osmosis.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a tool used for debugging a program.",
+        "category": null
+    },
+    {
+        "instruction": "Edit the following sentence to eliminate any grammar errors: They tried to fix the car all day.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+        "category": null
+    },
+    {
+        "instruction": "Write a humorous joke.",
+        "category": null
+    },
+    {
+        "instruction": "Put together a business plan for a new restaurant.",
+        "category": null
+    },
+    {
+        "instruction": "Devise a strategic plan for a fashion brand to increase its online presence.",
+        "category": null
+    },
+    {
+        "instruction": "Write a definition for the word \"meander\".",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the 3 most popular sports in the U.S.",
+        "category": null
+    },
+    {
+        "instruction": "Write 3 facts about the Tour de France",
+        "category": null
+    },
+    {
+        "instruction": "Describe the 1981 NBA MVP award ceremony",
+        "category": null
+    },
+    {
+        "instruction": "List 5 different fruit",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence:\n\n\"The candidate is a highly motivated individual\"",
+        "category": null
+    },
+    {
+        "instruction": "Name 4 different types of art",
+        "category": null
+    },
+    {
+        "instruction": "What is the history of the Tour de France?",
+        "category": null
+    },
+    {
+        "instruction": "In 50 words or less, describe the type of atmosphere a modern basketball game",
+        "category": null
+    },
+    {
+        "instruction": "What is black box testing and why is it important?",
+        "category": null
+    },
+    {
+        "instruction": "How can we use machine learning to improve sports coaching?",
+        "category": null
+    },
+    {
+        "instruction": "List 5 benefits of playing sports",
+        "category": null
+    },
+    {
+        "instruction": "Describe the impact of the Tour de France on the history of cycling",
+        "category": null
+    },
+    {
+        "instruction": "Shape the following sentence into a question:\n\nThe Houston Rockets are an American professional basketball team",
+        "category": null
+    },
+    {
+        "instruction": "How can analytics be used in sports?",
+        "category": null
+    },
+    {
+        "instruction": "Write a paragraph describing a sporting event",
+        "category": null
+    },
+    {
+        "instruction": "Fill in the blank with a word or phrase\n\nThe most successful team in the NBA is the ____",
+        "category": null
+    },
+    {
+        "instruction": "Take two words and create a completely new word by combining them.",
+        "category": null
+    },
+    {
+        "instruction": "Create a short poem using the word \"moon\".",
+        "category": null
+    },
+    {
+        "instruction": "List five advantages of using solar energy.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example of a travel destination in your favorite country.",
+        "category": null
+    },
+    {
+        "instruction": "Create an example of a web page.",
+        "category": null
+    },
+    {
+        "instruction": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the meaning of the phrase \"actions speak louder than words\".",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm some ideas for a fictional novel.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the benefits of exercise.",
+        "category": null
+    },
+    {
+        "instruction": "Submit a description of a important event in your life.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of three tips for public speaking.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a correct formula to calculate surface area of a triangle",
+        "category": null
+    },
+    {
+        "instruction": "Compose a tweet about successful teamwork",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the volume of a cylinder with a radius of 10 cm and a height of 5 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of the use of the word \"tentative\".",
+        "category": null
+    },
+    {
+        "instruction": "Write a story about a doctor and his patient",
+        "category": null
+    },
+    {
+        "instruction": "Find the synonym of the word \"loathe\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe a type of bird",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of the eight planets in our solar system",
+        "category": null
+    },
+    {
+        "instruction": "Generate an analysis of the book To Kill a Mockingbird",
+        "category": null
+    },
+    {
+        "instruction": "What is the chemical formula for water?",
+        "category": null
+    },
+    {
+        "instruction": "Explain the term \"impeachment\"",
+        "category": null
+    },
+    {
+        "instruction": "Compose a poem about loneliness.",
+        "category": null
+    },
+    {
+        "instruction": "Create a new Twitter profile for a medical doctor.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest an effective marketing strategy for a TV show.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a web address for a book recommendation website.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the purpose of a satellite in two sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Invent a new game involving strategy.",
+        "category": null
+    },
+    {
+        "instruction": "Discuss the most important effects social media has on society.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between plagiarism and copyright infringement.",
+        "category": null
+    },
+    {
+        "instruction": "Hypothesize why Australia has over 140 snake species.",
+        "category": null
+    },
+    {
+        "instruction": "Create a story about a parrot.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the benefits of having a mentor.",
+        "category": null
+    },
+    {
+        "instruction": "List the steps to write a 10-page essay.",
+        "category": null
+    },
+    {
+        "instruction": "Identify a tool that can be used to calculate risk.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a method to optimize a website\u2019s performance.",
+        "category": null
+    },
+    {
+        "instruction": "Present an argument for why writing a cover letter is important.",
+        "category": null
+    },
+    {
+        "instruction": "Propose a strategy to build an effective landing page.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the differences between a variable and a constant.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the role of a project manager",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a use case for an AI-driven chatbot",
+        "category": null
+    },
+    {
+        "instruction": "Outline the key differences between the Linux and Windows operating systems.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a persuasive argument for why a business should invest in SEO.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a miscommunication between two people.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the ethical implications of using facial recognition technology.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a vocab list for an AI-powered chatbot.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the differences between machine and deep learning",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence that uses the word \u2018zephyr\u2019",
+        "category": null
+    },
+    {
+        "instruction": "Explain the physics concept of projectile motion.",
+        "category": null
+    },
+    {
+        "instruction": "Write a function to convert Fahrenheit to Celsius",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a name for this new product.",
+        "category": null
+    },
+    {
+        "instruction": "List the most recent five books that Mark Twain wrote.",
+        "category": null
+    },
+    {
+        "instruction": "Write an algorithm to find the minimum element in an array.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the taxonomic classification for humans.",
+        "category": null
+    },
+    {
+        "instruction": "Translate the phrase \"I love you\" into Spanish.",
+        "category": null
+    },
+    {
+        "instruction": "Write a summary of the book \"The Catcher in the Rye\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a 5-item shopping list for a healthy breakfast.",
+        "category": null
+    },
+    {
+        "instruction": "What is the formula for calculating the area of a triangle?",
+        "category": null
+    },
+    {
+        "instruction": "Suggest 4 entertaining activities one can do with friends on a weekend.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence using the present tense of the verb \"eat\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 10 adjectives that describe the color blue.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the significance of the Battle of Gettysburg.",
+        "category": null
+    },
+    {
+        "instruction": "Delete the 2nd, 4th, and 5th element of the following array: [1, 2, 3, 4, 5, 6, 7].",
+        "category": null
+    },
+    {
+        "instruction": "Name two advantages of using a distributed database.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a situation where a chatbot would be more useful than a human assistant.",
+        "category": null
+    },
+    {
+        "instruction": "Create a dialogue between two colleagues discussing a project they are working on.",
+        "category": null
+    },
+    {
+        "instruction": "Name five countries with the most number of UNESCO World Heritage sites.",
+        "category": null
+    },
+    {
+        "instruction": "Create a recipe for a Creamy Tomato Soup.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the economic system of the United States.",
+        "category": null
+    },
+    {
+        "instruction": "Build a bridge between two islands.",
+        "category": null
+    },
+    {
+        "instruction": "Create a table of ten of the world's wealthiest people.",
+        "category": null
+    },
+    {
+        "instruction": "Tell me about the seasons in the temperate forest biome.",
+        "category": null
+    },
+    {
+        "instruction": "Convert 28 cm to inches.",
+        "category": null
+    },
+    {
+        "instruction": "Predict the weather in Los Angeles tomorrow.",
+        "category": null
+    },
+    {
+        "instruction": "Create a plan for a budget-friendly Thanksgiving meal.",
+        "category": null
+    },
+    {
+        "instruction": "Spell the word \"xylophone\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a pseudocode for sorting an array.",
+        "category": null
+    },
+    {
+        "instruction": "Ask the assistant to book a flight from Boston to Miami for June 9th.",
+        "category": null
+    },
+    {
+        "instruction": "Give me a synonym for the word 'love'.",
+        "category": null
+    },
+    {
+        "instruction": "Name two characters in the novel Moby Dick.",
+        "category": null
+    },
+    {
+        "instruction": "Give me a CSS code to make the font size 20px.",
+        "category": null
+    },
+    {
+        "instruction": "Define what a neural network is.",
+        "category": null
+    },
+    {
+        "instruction": "Create a grammar for the phrase \"a milkshake\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a short story about a scientist in a lab.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence in a more formal way:\n\n\"I want to learn about this new app.\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate a funny joke.",
+        "category": null
+    },
+    {
+        "instruction": "Provide 3 potential solutions to reduce the amount of plastic waste.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a snack that you can make in under 5 minutes.",
+        "category": null
+    },
+    {
+        "instruction": "Create a mnemonic to remember the eight planets of our solar system.",
+        "category": null
+    },
+    {
+        "instruction": "Write an algorithm to calculate the perimeter of a rectangle.",
+        "category": null
+    },
+    {
+        "instruction": "Design an app interface for a book recommendation system.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a tagline for a mobile game about cooking.",
+        "category": null
+    },
+    {
+        "instruction": "Create a question about the consequences of global warming.",
+        "category": null
+    },
+    {
+        "instruction": "State a mathematical equation that describes the relationship between two variables.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a process of cleaning silverware.",
+        "category": null
+    },
+    {
+        "instruction": "Give a possible explanation for recent declines in pollinator populations.",
+        "category": null
+    },
+    {
+        "instruction": "Create a rule for proper hand-washing technique.",
+        "category": null
+    },
+    {
+        "instruction": "Identify and define the parts of a cell.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five positive attitudes.",
+        "category": null
+    },
+    {
+        "instruction": "Identify what type of sentence this is: My dog is cuddly and cute.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence using a synonym for the word \"impact\": The impact of the pandemic has been devastating.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process of thawing frozen food.",
+        "category": null
+    },
+    {
+        "instruction": "Name three famous figures who were contemporaries of Galileo Galilei.",
+        "category": null
+    },
+    {
+        "instruction": "What grade did you get in your English class?",
+        "category": null
+    },
+    {
+        "instruction": "Name two component of a computer system.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how to achieve the American dream in one sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an algorithm for a sorting machine.",
+        "category": null
+    },
+    {
+        "instruction": "Develop a pitch for a new technology product that can measure access to healthcare.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of tips to help someone who is new to blogging.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a recipe for a healthy breakfast.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the effect that virtual learning has on student performance.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a random password of length 10",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of information retrieval.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the concept of natural language processing.",
+        "category": null
+    },
+    {
+        "instruction": "List the names of four social media platforms.",
+        "category": null
+    },
+    {
+        "instruction": "Create a timeline of the key events surrounding the 2004 Indian Ocean earthquake and tsunami.",
+        "category": null
+    },
+    {
+        "instruction": "How do you create a pivot table in Excel?",
+        "category": null
+    },
+    {
+        "instruction": "Identify the time complexity of the Insertion Sort algorithm.",
+        "category": null
+    },
+    {
+        "instruction": "Name five sites located in the Ancient Near East.",
+        "category": null
+    },
+    {
+        "instruction": "Synthesize an argument in support of renewable energy sources.",
+        "category": null
+    },
+    {
+        "instruction": "Develop an algorithm to sort the following numbers: 5, 3, 9, 1.",
+        "category": null
+    },
+    {
+        "instruction": "Describe why you would like to work for this company.",
+        "category": null
+    },
+    {
+        "instruction": "Find a dinosaur species in the Jurassic Period with a name starting with a \"T\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a non-literal analogy for the process of creating a business.",
+        "category": null
+    },
+    {
+        "instruction": "Give a creative title for an article about the use of AI in travel.",
+        "category": null
+    },
+    {
+        "instruction": "Write a Haiku poem about a sunset.",
+        "category": null
+    },
+    {
+        "instruction": "Write a customer review for a car wash service.",
+        "category": null
+    },
+    {
+        "instruction": "Find the area of a square shape with side length 5 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story about a visit to a museum.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the sound of a train passing by.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the taste of an apple.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how a relay works.",
+        "category": null
+    },
+    {
+        "instruction": "What is the gravitational potential energy of a 5-kilogram object at height 10 meters?",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast water and oil.",
+        "category": null
+    },
+    {
+        "instruction": "Create a logo for a shoe company.",
+        "category": null
+    },
+    {
+        "instruction": "Analyze the popularity of the term 'artificial intelligence' in the last five years",
+        "category": null
+    },
+    {
+        "instruction": "Generate a story about a child's first day of school",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a way to make physical activity a part of your daily routine.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what is foreshadowing.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with 3 tips for writing effective dialogue.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a headline for a news article about the rising cost of healthcare.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest an algorithm to classify musical composition as \u2018romantic\u2019 or \u2018modern\u2019.",
+        "category": null
+    },
+    {
+        "instruction": "Explain Schrodinger's wave equation.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a database system to store customer records in a car dealership.",
+        "category": null
+    },
+    {
+        "instruction": "Sort the following numbers in ascending order: 12, 26, 83, 19.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a catchy slogan for a new restaurant.",
+        "category": null
+    },
+    {
+        "instruction": "Create a persona for a fictional e-commerce store selling sports equipment.",
+        "category": null
+    },
+    {
+        "instruction": "Write a paragraph describing a meeting between two friends.",
+        "category": null
+    },
+    {
+        "instruction": "Formulate a marketing plan for a new mobile app.",
+        "category": null
+    },
+    {
+        "instruction": "Write a review for a book of your choice.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a child care center.",
+        "category": null
+    },
+    {
+        "instruction": "Create an outline for a presentation about the current state of the world economy.",
+        "category": null
+    },
+    {
+        "instruction": "Make a suggestion for a topic for a persuasive essay.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why it is important to stay hydrated.",
+        "category": null
+    },
+    {
+        "instruction": "Additionally, give me a entertaining story about a conversation with a stranger on a bus.",
+        "category": null
+    },
+    {
+        "instruction": "Create a successful dentist marketing campaign.",
+        "category": null
+    },
+    {
+        "instruction": "If a customer calls and wants to find out their order status, what steps should the customer service representative take?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the features of an effective time management strategy.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest some activities for a family game night.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the characteristics of a successful entrepreneur.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the different stages in the software development lifecycle.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the book \"The Goldfinch\" by Donna Tartt",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 4 healthy breakfast ideas.",
+        "category": null
+    },
+    {
+        "instruction": "Write a definition for the term \"machine learning\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a metaphor to explain the concept of artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "What is the scientific definition of metabolism?",
+        "category": null
+    },
+    {
+        "instruction": "Generate 3 marketing ideas to increase engagement on a product's social media account.",
+        "category": null
+    },
+    {
+        "instruction": "Name 3 benefits of using cloud computing.",
+        "category": null
+    },
+    {
+        "instruction": "Create a hashtag for a new marketing campaign.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 3 healthy snacks for children.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a description of the possible benefits of going car-less to a potential customer.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite this sentence so it\u2019s less verbose: \u201cThe supervisor was incapable of overseeing the entire project, so she was relieved of her duties\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Generate 3 blog topic ideas based on the keyword \u201cweb automation\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Edit this passage to make it more concise:\n\nDuring the spring season, the temperature tends to be very pleasant, making it a great time of year to go outdoors.",
+        "category": null
+    },
+    {
+        "instruction": "Find out the CEO of IBM",
+        "category": null
+    },
+    {
+        "instruction": "Reverse engineer the following code snippet and explain what is happening in 4 sentences.\n\nvar x = 3\nvar y = x + 4",
+        "category": null
+    },
+    {
+        "instruction": "Given this sentence, predict the part of speech of the word \u201cgroomed\u201d\n\nHe groomed the puppy until it was perfectly clean",
+        "category": null
+    },
+    {
+        "instruction": "List 5 things that can be bought at a grocery store",
+        "category": null
+    },
+    {
+        "instruction": "Prepare a meal plan for tomorrow for someone who wants to eat healthy and has a limited budget",
+        "category": null
+    },
+    {
+        "instruction": "Create a headline for an article about the top 5 trends in digital marketing",
+        "category": null
+    },
+    {
+        "instruction": "Generate a research question related to the following topic: How technology is revolutionizing the shopping experience",
+        "category": null
+    },
+    {
+        "instruction": "Disconnect the following internet cable correctly.",
+        "category": null
+    },
+    {
+        "instruction": "Find the minimum value of 132 - 5*3",
+        "category": null
+    },
+    {
+        "instruction": "Generate a 10 word list of descriptive words for loneliness.",
+        "category": null
+    },
+    {
+        "instruction": "Recite a poem about rivers.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the effects of global warming.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a plan to get good sleep each night.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the cost of 4 apples at $2.50 each.",
+        "category": null
+    },
+    {
+        "instruction": "List five steps for writing an essay.",
+        "category": null
+    },
+    {
+        "instruction": "In this task, you need to write an appropriate response to the phrase \"take a break\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative activity for a child to do during their summer vacation.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a piece of advice to someone who is feeling unmotivated.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story in 100 words or less.",
+        "category": null
+    },
+    {
+        "instruction": "What is the meaning of the idiom \"A penny saved is a penny earned\"?",
+        "category": null
+    },
+    {
+        "instruction": "List three benefits of meditation",
+        "category": null
+    },
+    {
+        "instruction": "Create a character profile for a female scientist.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for \"Acme Limousines\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe the setting of a dark and mysterious forest.",
+        "category": null
+    },
+    {
+        "instruction": "Edit the following sentence to make it more concise: \"In the home, there are often difficulties in managing time for tasks such as cleaning and laundry\"",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why it is important to establish trust with customers.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a SQL query that will retrieve the first 5 records from a table called \"Customers\".",
+        "category": null
+    },
+    {
+        "instruction": "Recommend a healthy snack for work.",
+        "category": null
+    },
+    {
+        "instruction": "Design a birthday card for a 7 year old.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the number of square meters in a 10x10 room.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm 4 possible options to reduce pollution in the city.",
+        "category": null
+    },
+    {
+        "instruction": "Given an example of a valid sentiment analysis scenario.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the two religions, Christianity and Islam.",
+        "category": null
+    },
+    {
+        "instruction": "You need to suggest 3 strategies to optimize a website for Google search engine.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what a computer algorithm is.",
+        "category": null
+    },
+    {
+        "instruction": "Create a dialogue between two characters for a conflict resolution.",
+        "category": null
+    },
+    {
+        "instruction": "Predict what might happen if the Earth's temperature rises.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of ideas for an app that helps people save money.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a restaurant that serves traditional Chinese dishes.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a technology used for measuring people's emotional responses.",
+        "category": null
+    },
+    {
+        "instruction": "Name five medicinal plants widely used in Ayurveda.",
+        "category": null
+    },
+    {
+        "instruction": "generate an algorithm to find the first common ancestor of two nodes in a binary tree.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story of friendship between two boys from different backgrounds.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of how to use an AI assistant to automate a customer service process.",
+        "category": null
+    },
+    {
+        "instruction": "List five factors that influence the cost of producing a good.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the process of gaining creditworthiness for a loan",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of tips to improve metabolism.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story about a robot who has to complete a difficult task.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a song in C Major.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a triangle with sides measuring 8cm, 5cm, and 6cm.",
+        "category": null
+    },
+    {
+        "instruction": "Describe how plants look like in the winter.",
+        "category": null
+    },
+    {
+        "instruction": "What type of number is -625?",
+        "category": null
+    },
+    {
+        "instruction": "Find the sum of the interior angles of a polygon with five sides.",
+        "category": null
+    },
+    {
+        "instruction": "What is the difference between a porcupine and a hedgehog?",
+        "category": null
+    },
+    {
+        "instruction": "Name one chemical that is both an acid and a base.",
+        "category": null
+    },
+    {
+        "instruction": "Write a 200-word essay explaining the importance of sustainable energy.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the type of sentence \"I drove to the store yesterday\".",
+        "category": null
+    },
+    {
+        "instruction": "Construct an argument supporting the implementation of green energy.",
+        "category": null
+    },
+    {
+        "instruction": "Edit the following sentence to make it more concise: \"The cat was sitting on the fence and meowing loudly\".",
+        "category": null
+    },
+    {
+        "instruction": "Describe some of the benefits of a vegetarian diet.",
+        "category": null
+    },
+    {
+        "instruction": "Print all the prime numbers between 1 and 50.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what is an algorithmic trading.",
+        "category": null
+    },
+    {
+        "instruction": "Arrange the following words to make a meaningful sentence: selling do investors to advice trust.",
+        "category": null
+    },
+    {
+        "instruction": "Split the following sentence into two declarative sentences: \"The food was delicious and the service was excellent\".",
+        "category": null
+    },
+    {
+        "instruction": "Explain how neural networks can be used to predict stock prices.",
+        "category": null
+    },
+    {
+        "instruction": "Name the 6 most populous cities in China.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the effects of individual and societal performance",
+        "category": null
+    },
+    {
+        "instruction": "What challenges will an AI system face while trying to play chess?",
+        "category": null
+    },
+    {
+        "instruction": "Generate two interesting facts about potatoes.",
+        "category": null
+    },
+    {
+        "instruction": "Write a detailed introduction to the subject of machine learning.",
+        "category": null
+    },
+    {
+        "instruction": "What is the main benefit of using a natural language processing (NLP) system?",
+        "category": null
+    },
+    {
+        "instruction": "How does unsupervised learning work?",
+        "category": null
+    },
+    {
+        "instruction": "List three advantages of using artificial neural networks for machine learning.",
+        "category": null
+    },
+    {
+        "instruction": "What is the result of 12/3?",
+        "category": null
+    },
+    {
+        "instruction": "Select the correct answer: what is the difference between a class and an object?",
+        "category": null
+    },
+    {
+        "instruction": "Design an informative brochure about the importance of recycling.",
+        "category": null
+    },
+    {
+        "instruction": "Find a synonym for the word 'start'.",
+        "category": null
+    },
+    {
+        "instruction": "Find the area of a rectangle with width = 4m and height = 7m.",
+        "category": null
+    },
+    {
+        "instruction": "Name a famous Italian singer.",
+        "category": null
+    },
+    {
+        "instruction": "What does an algorithm do?",
+        "category": null
+    },
+    {
+        "instruction": "Find the perimeter of a triangle with sides = 2m, 1m, 3m.",
+        "category": null
+    },
+    {
+        "instruction": "What is the current population of India?",
+        "category": null
+    },
+    {
+        "instruction": "In your own words, explain what a blockchain is.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a tweet about the topic \"The importance of greenery in urban areas\".",
+        "category": null
+    },
+    {
+        "instruction": "Name two topics covered in a sociology course.",
+        "category": null
+    },
+    {
+        "instruction": "Change the sentence \"It wasn't supposed to be like this\" into a declarative sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the story of \"The Three Little Pigs\" in two sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Create a unique instance of the word \"beauty\" using a simile.",
+        "category": null
+    },
+    {
+        "instruction": "Find the median of the set of numbers {4, 10, 8, 11, 1}.",
+        "category": null
+    },
+    {
+        "instruction": "Translate \"Bonjour\" into English.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the sentence: \"The piece was written in a poetic form\"",
+        "category": null
+    },
+    {
+        "instruction": "Write a function that takes in a list of numbers and returns a list of the numbers in reverse order.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a tweet of 140 characters or less that promotes the importance of education.",
+        "category": null
+    },
+    {
+        "instruction": "Write a JavaScript function that takes in a string and returns an object with each character of the string as a key, and the number of times that character appears in the string as the value.",
+        "category": null
+    },
+    {
+        "instruction": "Write a sentence containing a hyperbolic metaphor.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a blog post of 500 words or less that discusses a chosen topic",
+        "category": null
+    },
+    {
+        "instruction": "Define the term 'anthropomorphism'.",
+        "category": null
+    },
+    {
+        "instruction": "Write a python script to convert a temperature from Celsius to Fahrenheit.",
+        "category": null
+    },
+    {
+        "instruction": "Create three example sentences with homophones.",
+        "category": null
+    },
+    {
+        "instruction": "List two advantages for using a computer",
+        "category": null
+    },
+    {
+        "instruction": "Write a 300 word report on the benefits of using AI in the criminal justice system.",
+        "category": null
+    },
+    {
+        "instruction": "Compile a list of ethical considerations for the development of AI systems.",
+        "category": null
+    },
+    {
+        "instruction": "Output a list of a different kind of fruits",
+        "category": null
+    },
+    {
+        "instruction": "Output the synonyms of the word \"opportunity\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate 3 metaphors to describe an elephant.",
+        "category": null
+    },
+    {
+        "instruction": "Define \u2018Exploratory Data Analysis\u2019.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of a complex adverb",
+        "category": null
+    },
+    {
+        "instruction": "Make a prediction for the next year in terms of the political situation in the US",
+        "category": null
+    },
+    {
+        "instruction": "What is the main theme of the book \u2018The Catcher in the Rye\u2019?",
+        "category": null
+    },
+    {
+        "instruction": "Name a way to reduce water pollution.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of benefits that can be derived from a healthy lifestyle.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm ideas for a creative ensemble for a formal event.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of book titles for a fantasy novel.",
+        "category": null
+    },
+    {
+        "instruction": "Present an argument in favor of using public transportation.",
+        "category": null
+    },
+    {
+        "instruction": "Discuss the main components of a computer system.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of exponential growth.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how design thinking helps organizations to innovate.",
+        "category": null
+    },
+    {
+        "instruction": "Write a definition for the phrase \"design thinking\".",
+        "category": null
+    },
+    {
+        "instruction": "Name three countries that are located in Asia.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the relationship between design thinking and innovation.",
+        "category": null
+    },
+    {
+        "instruction": "List two benefits of using design thinking.",
+        "category": null
+    },
+    {
+        "instruction": "Compose 5 midi notes that sound happy and hopeful.",
+        "category": null
+    },
+    {
+        "instruction": "What are some common causes of car accidents?",
+        "category": null
+    },
+    {
+        "instruction": "What is the basic goal of a mutual fund?",
+        "category": null
+    },
+    {
+        "instruction": "Name three countries in Europe whose population are over 50 million.",
+        "category": null
+    },
+    {
+        "instruction": "What values were promised in the United States Declaration of Independence?",
+        "category": null
+    },
+    {
+        "instruction": "Search the web for the most common symptoms of the flu.",
+        "category": null
+    },
+    {
+        "instruction": "What are the most basic elements of HTML?",
+        "category": null
+    },
+    {
+        "instruction": "Assign two values to the following variables: x=2, y=3",
+        "category": null
+    },
+    {
+        "instruction": "What are the environmental impacts of plastic pollution?",
+        "category": null
+    },
+    {
+        "instruction": "Name three major rivers in South America.",
+        "category": null
+    },
+    {
+        "instruction": "How can the use of predictive analytics benefit a business?",
+        "category": null
+    },
+    {
+        "instruction": "Identify the hypernym for the word \"dairy\".",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence using the words \"oppress\", \"deserve\" and \"equality\".",
+        "category": null
+    },
+    {
+        "instruction": "Suggest an activity to enjoy in nature.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of items to pack for a night camping trip.",
+        "category": null
+    },
+    {
+        "instruction": "Create 3 new rules for a game.",
+        "category": null
+    },
+    {
+        "instruction": "Build a chatbot dialogue to take customer order.",
+        "category": null
+    },
+    {
+        "instruction": "Produce a story about a bear.",
+        "category": null
+    },
+    {
+        "instruction": "Name five animals found in the rainforest.",
+        "category": null
+    },
+    {
+        "instruction": "Analyze the pros and cons of online shopping.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the story of Little Red Riding Hood.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the differences between a pig and a cow.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 6 questions about sustainable energy.",
+        "category": null
+    },
+    {
+        "instruction": "Analyze the effects of poverty on mental health.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a title for an article about ransomware attacks.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 7 reasons why people should exercise regularly.",
+        "category": null
+    },
+    {
+        "instruction": "What are the consequences of high levels of air pollution?",
+        "category": null
+    },
+    {
+        "instruction": "Describe a psychological condition called \"depersonalization disorder\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 8 social media platforms.",
+        "category": null
+    },
+    {
+        "instruction": "Analyze the environmental impact of plastic bags.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 countries with the highest human development index.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example of a formal email.",
+        "category": null
+    },
+    {
+        "instruction": "Write an advertisement that promotes a product.",
+        "category": null
+    },
+    {
+        "instruction": "Define the expression in the context of computing.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of questions that you would ask to get to know someone better.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a business plan for a start-up company.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of how cultural differences can affect communication.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example of a well-written blog post.",
+        "category": null
+    },
+    {
+        "instruction": "Open up a discussion about a given topic.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of tips for someone who is learning a new language.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example of a symbol widely used in the field of mathematics.",
+        "category": null
+    },
+    {
+        "instruction": "List two factors that causes global climate change?",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the product of 5 and 3.",
+        "category": null
+    },
+    {
+        "instruction": "List two benefits of studying English.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a question with the keyword \u201cfungi\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Create a web page that sells women's clothing.",
+        "category": null
+    },
+    {
+        "instruction": "Create a script to generate an array of random numbers.",
+        "category": null
+    },
+    {
+        "instruction": "Give five examples of an extreme weather condition.",
+        "category": null
+    },
+    {
+        "instruction": "How many states are there in the United States?",
+        "category": null
+    },
+    {
+        "instruction": "Provide a list containing five adjectives to describe an elephant.",
+        "category": null
+    },
+    {
+        "instruction": "Develop an algorithm to find the maximum number in a list.",
+        "category": null
+    },
+    {
+        "instruction": "Create a data structure appropriate for storing student records.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story or a poem",
+        "category": null
+    },
+    {
+        "instruction": "Create a regex pattern to match all lowercase hexadecimal words",
+        "category": null
+    },
+    {
+        "instruction": "What are some methods you can use to combat post-conference fatigue?",
+        "category": null
+    },
+    {
+        "instruction": "Write a mission statement for a company.",
+        "category": null
+    },
+    {
+        "instruction": "How could you use AI in the service industry?",
+        "category": null
+    },
+    {
+        "instruction": "What is the relationship between climate change and ocean acidification?",
+        "category": null
+    },
+    {
+        "instruction": "Describe 3 ways in which AI can help manage inventory levels.",
+        "category": null
+    },
+    {
+        "instruction": "What is the estimated global population in 2021?",
+        "category": null
+    },
+    {
+        "instruction": "What kind of impact does the Internet of Things (IoT) have on businesses?",
+        "category": null
+    },
+    {
+        "instruction": "Write a few sentences describing a zombie apocalypse.",
+        "category": null
+    },
+    {
+        "instruction": "What is the most efficient approach to reducing carbon emissions?",
+        "category": null
+    },
+    {
+        "instruction": "Devise a plan for how a company can successfully diversify its workforce.",
+        "category": null
+    },
+    {
+        "instruction": "How will AI affect the medical industry in the next 10 years?",
+        "category": null
+    },
+    {
+        "instruction": "Create a metaphor to describe the situation of today\u2019s job market.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the major components of a well-rounded diet.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a definition for the term \"artificial intelligence\".",
+        "category": null
+    },
+    {
+        "instruction": "What are the effects of long-term exposure to air pollution?",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the benefits of using solar energy versus using fossil fuels.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a solution to reduce emissions from transportation.",
+        "category": null
+    },
+    {
+        "instruction": "Write an original story with a beginning, middle, and end.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+        "category": null
+    },
+    {
+        "instruction": "Could you create a subject + verb + object structure using the words bicycle and floating?",
+        "category": null
+    },
+    {
+        "instruction": "Explain why AI assistants can help us in daily life.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a short story about a robot who is able to learn to do chores on its own.",
+        "category": null
+    },
+    {
+        "instruction": "Find the highest peak in the world.",
+        "category": null
+    },
+    {
+        "instruction": "Write an article about climate change.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a five-word phrase using the words apple, blueberry and pear.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the character Cinderella in 5 sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Create a complex mathematical expression in notation.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate 8 minus 6 in the base two system.",
+        "category": null
+    },
+    {
+        "instruction": "What is the longest river in the United States?",
+        "category": null
+    },
+    {
+        "instruction": "Write a detailed description of the Mona Lisa.",
+        "category": null
+    },
+    {
+        "instruction": "Name 3 types of clouds.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the color yellow in 3 words.",
+        "category": null
+    },
+    {
+        "instruction": "Write a five-word sentence using the words \"happy\", \"content\", and \"dream\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence that describes a feature of a computer.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of advantages of using paper money.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a marketing slogan for a car company.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the importance of using a dictionary.",
+        "category": null
+    },
+    {
+        "instruction": "Write a blurb for a book about time travel.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a high-level outline for a presentation on artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of potential problems with online shopping.",
+        "category": null
+    },
+    {
+        "instruction": "Give advice on how to stay fit and healthy during the pandemic.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast a human and a cat.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a story about fairies who come to help humans.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the structure of the ocean floor.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the differences between a tomato and a watermelon.",
+        "category": null
+    },
+    {
+        "instruction": "Create an analogy to explain cloud computing.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of factors that contribute to an individual's success.",
+        "category": null
+    },
+    {
+        "instruction": "Name three things that a bookkeeper needs to do.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why the moon looks different on different nights.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a timeline of the American Civil War.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the basic principles of the theory of evolution.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm strategies to reduce food waste.",
+        "category": null
+    },
+    {
+        "instruction": "Name three elements in the periodic table.",
+        "category": null
+    },
+    {
+        "instruction": "Generate three questions that could be asked on computer science.",
+        "category": null
+    },
+    {
+        "instruction": "Compute the area of a rectangle where the lenght is 5 cm and the width is 2 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Name a popular amusement park in Europe",
+        "category": null
+    },
+    {
+        "instruction": "List three Mediterranean countries",
+        "category": null
+    },
+    {
+        "instruction": "Convert 20 inches to centimetres",
+        "category": null
+    },
+    {
+        "instruction": "Tell me a horror story that takes place in an abandoned house.",
+        "category": null
+    },
+    {
+        "instruction": "Write a letter to your future self 10 years from now.",
+        "category": null
+    },
+    {
+        "instruction": "What is the third law of thermodynamics?",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five famous people from the 20th century and provide a brief description of each one.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the potential harms of artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of sustainable development in your own words.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five vegetables and their nutritional benefits.",
+        "category": null
+    },
+    {
+        "instruction": "How is a liquid chromatography differs from gas chromatography?",
+        "category": null
+    },
+    {
+        "instruction": "Write a short poem about nature.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the pros and cons of technology-driven healthcare.",
+        "category": null
+    },
+    {
+        "instruction": "Identify five security measures that should be taken to protect online data.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest five ways to make a website more engaging.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the characteristics of a successful team leader.",
+        "category": null
+    },
+    {
+        "instruction": "Identify 5 areas where AI is being used in manufacturing",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 creative and inspiring usernames.",
+        "category": null
+    },
+    {
+        "instruction": "Describe what the world would be like in a perfect utopian society.",
+        "category": null
+    },
+    {
+        "instruction": "Generate five topic ideas for a podcast on self-care.",
+        "category": null
+    },
+    {
+        "instruction": "Code a function to determine if two strings are anagrams of each other.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the steps to make an apple pie.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of five musical genres from the 1990s.",
+        "category": null
+    },
+    {
+        "instruction": "Create a problem statement for an online course about public speaking.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a response to \"What do you think about artificial intelligence?\".",
+        "category": null
+    },
+    {
+        "instruction": "Write a short description of a French Bulldog.",
+        "category": null
+    },
+    {
+        "instruction": "Create an outline for a research paper on the effects of social media on mental health.",
+        "category": null
+    },
+    {
+        "instruction": "Differentiate between a data set and a data frame.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of books and authors in the fantasy genre",
+        "category": null
+    },
+    {
+        "instruction": "Explain the terms 'biased' and 'unbiased'.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of countries in South America.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the role of an AI researcher.",
+        "category": null
+    },
+    {
+        "instruction": "Create a poem that explains the wildflower's resilience.",
+        "category": null
+    },
+    {
+        "instruction": "What would happen if the Earth's rotation were to suddenly stop?",
+        "category": null
+    },
+    {
+        "instruction": "Suggest 4 ideas that an organisation could utilize to promote digital literacy.",
+        "category": null
+    },
+    {
+        "instruction": "Identify 5 online resources for improving public speaking.",
+        "category": null
+    },
+    {
+        "instruction": "Identify 3 ways to improve customer service.",
+        "category": null
+    },
+    {
+        "instruction": "What are three ways to reduce single-use plastic waste?",
+        "category": null
+    },
+    {
+        "instruction": "Make up a sentence using the words \"various\" and \"scrutiny\"",
+        "category": null
+    },
+    {
+        "instruction": "What is a major cause of air pollution?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a metaphor that compares life to a journey",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a creative think to recycle an old shoe",
+        "category": null
+    },
+    {
+        "instruction": "Name five countries in Africa",
+        "category": null
+    },
+    {
+        "instruction": "Explain the difference between artificial intelligence and machine learning",
+        "category": null
+    },
+    {
+        "instruction": "Name three artificial intelligence applications",
+        "category": null
+    },
+    {
+        "instruction": "List two problems caused by climate change",
+        "category": null
+    },
+    {
+        "instruction": "Generate a past-tense verb that describes a person driving a car.",
+        "category": null
+    },
+    {
+        "instruction": "Describe an environmental issue that has been in the news recently and explain why it is important.",
+        "category": null
+    },
+    {
+        "instruction": "Research the biography of a famous person and explain what has made them successful.",
+        "category": null
+    },
+    {
+        "instruction": "Name a type of Indian cuisine.",
+        "category": null
+    },
+    {
+        "instruction": "What is the primary color of a peacock?",
+        "category": null
+    },
+    {
+        "instruction": "Write a funny joke suitable for a PG-13 audience.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a book review for the book \"The Alchemist\" by Paulo Coelho.",
+        "category": null
+    },
+    {
+        "instruction": "How does GPT-3 work?",
+        "category": null
+    },
+    {
+        "instruction": "Create a 'How to' guide on baking a cake.",
+        "category": null
+    },
+    {
+        "instruction": "Evaluate the expression \"2x+7\" for x=2.",
+        "category": null
+    },
+    {
+        "instruction": "Search the web and explain how global warming affects the polar ice caps.",
+        "category": null
+    },
+    {
+        "instruction": "Imagine you are writing a narrative story. Describe the protagonist.",
+        "category": null
+    },
+    {
+        "instruction": "Find the roots of the polynomial equation \"5x2 +2x -3 =0\".",
+        "category": null
+    },
+    {
+        "instruction": "Edit the sentence: \"I likes reading\"",
+        "category": null
+    },
+    {
+        "instruction": "Name three types of machine learning algorithms.",
+        "category": null
+    },
+    {
+        "instruction": "Determine the meaning of the word 'bemused'.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five possible majors for an engineering student.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the working of a blockchain ledger.",
+        "category": null
+    },
+    {
+        "instruction": "Create a for loop in Python to print numbers from 1 to 10.",
+        "category": null
+    },
+    {
+        "instruction": "Find the five largest cities in France.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of a hash function.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of words that rhyme with 'cat'.",
+        "category": null
+    },
+    {
+        "instruction": "Find the longest river in Africa.",
+        "category": null
+    },
+    {
+        "instruction": "What are the two main components of a cryptocurrency?",
+        "category": null
+    },
+    {
+        "instruction": "Write a description of a character in the form of a haiku.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of any 5 tips for saving money.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a tag line for a cafe.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 activities to do outdoors on a rainy day.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a title for a book about personal growth.",
+        "category": null
+    },
+    {
+        "instruction": "Find information about the 4th President of the United States.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the capital of Mexico.",
+        "category": null
+    },
+    {
+        "instruction": "List the top ten highest peaks in the world.",
+        "category": null
+    },
+    {
+        "instruction": "Write a description for a barbecue recipe.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a business name for a company that sells Jewelry.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the rules of the game Soccer.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm ideas for a children's party.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a tweet about the importance of renewable energy.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a tweet to spread awareness about global warming.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 things you can do to reduce your carbon footprint.",
+        "category": null
+    },
+    {
+        "instruction": "Explain Heisenberg's uncertainty principle.",
+        "category": null
+    },
+    {
+        "instruction": "Identify two reasons for the growth of technology.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 branches of mathematics.",
+        "category": null
+    },
+    {
+        "instruction": "Explain in detail the process of mitosis.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a random pun.",
+        "category": null
+    },
+    {
+        "instruction": "Write a character sketch of a villain in a story.",
+        "category": null
+    },
+    {
+        "instruction": "Name 3 properties of water.",
+        "category": null
+    },
+    {
+        "instruction": "Write about a fictional character in 50 words.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative way to market a movie.",
+        "category": null
+    },
+    {
+        "instruction": "What advantages does social media have over traditional advertising?",
+        "category": null
+    },
+    {
+        "instruction": "Give a three-step process on how to make a smoothie.",
+        "category": null
+    },
+    {
+        "instruction": "What is a unique way to decorate a living room?",
+        "category": null
+    },
+    {
+        "instruction": "Who was the first U.S. President?",
+        "category": null
+    },
+    {
+        "instruction": "Give three ways to increase website traffic.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between evidence-based policy and convention-based policy.",
+        "category": null
+    },
+    {
+        "instruction": "How did scarcity affect the ancient civilizations?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a recipe for spinach and feta quiche.",
+        "category": null
+    },
+    {
+        "instruction": "In your own words, define sustainability.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the importance of collaboration in the classroom.",
+        "category": null
+    },
+    {
+        "instruction": "Name an extreme sport.",
+        "category": null
+    },
+    {
+        "instruction": "Assume you are an art collector and are on the lookout for artwork. What questions would you ask a gallery?",
+        "category": null
+    },
+    {
+        "instruction": "Name three things an unnatural disasters could cause",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast a Linux system and a Windows system.",
+        "category": null
+    },
+    {
+        "instruction": "Write a regular expression that can match a valid email address.",
+        "category": null
+    },
+    {
+        "instruction": "What is the major difference between TCP and UDP?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between the terms variance and standard deviation.",
+        "category": null
+    },
+    {
+        "instruction": "How many miniutes does it take for the Earth to complete one rotation?",
+        "category": null
+    },
+    {
+        "instruction": "Design an experiment to test the effect of temperature on plant growth.",
+        "category": null
+    },
+    {
+        "instruction": "Find the probability of drawing a two from a standard deck of 52 cards.",
+        "category": null
+    },
+    {
+        "instruction": "Write five pros of online education.",
+        "category": null
+    },
+    {
+        "instruction": "Give the Spanish translation for \"fox\".",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the circumference of a circle with a radius of 4 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a time you felt excited.",
+        "category": null
+    },
+    {
+        "instruction": "Name at least four reasons why communism could be a desirable country.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a healthy breakfast recipe for a busy morning.",
+        "category": null
+    },
+    {
+        "instruction": "List five benefits of exercising regularly.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 tips to write concise emails.",
+        "category": null
+    },
+    {
+        "instruction": "Create a plan for using one hour productively.",
+        "category": null
+    },
+    {
+        "instruction": "Discuss the importance of proper space management in an office.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 features of a good team leader.",
+        "category": null
+    },
+    {
+        "instruction": "Compare the data storage methods for an online shopping website.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 techniques for effective time management.",
+        "category": null
+    },
+    {
+        "instruction": "List 3 features of an effective website design.",
+        "category": null
+    },
+    {
+        "instruction": "Create a plan for how to learn a new skill in 3 months.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 prominent fashion brands.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story describing a life-changing decision",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of 10 items representing the main features of a phone",
+        "category": null
+    },
+    {
+        "instruction": "What are the three characteristics of a good argument?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a headline for an article about the effects of the Covid-19 pandemic.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a positive experience at a restaurant.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five common idioms related to animals.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a character from the novel Pride and Prejudice.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with 10 adjectives to describe a painting.",
+        "category": null
+    },
+    {
+        "instruction": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the key differences between an organic and inorganic compound.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm some ideas on how to reduce water waste.",
+        "category": null
+    },
+    {
+        "instruction": "Write three original metaphors to describe a stormy night.",
+        "category": null
+    },
+    {
+        "instruction": "What is the difference between a static method and an instance method?",
+        "category": null
+    },
+    {
+        "instruction": "Write a sample essay of 500 words on the topic of artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Convert the decimal number 18 to its binary representation",
+        "category": null
+    },
+    {
+        "instruction": "Outline the main points of a persuasive speech on the importance of environmental sustainability.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 items we are most likely to find in a garage.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a timeline of the main events in World War II.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of multi-label classification.",
+        "category": null
+    },
+    {
+        "instruction": "Write a script for a customer service chatbot.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest 5 methods for solving an optimization problem.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between supervised and unsupervised learning.",
+        "category": null
+    },
+    {
+        "instruction": "Write an algorithm to implement a binary search tree.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a random sequence of 12 letters.",
+        "category": null
+    },
+    {
+        "instruction": "Create a title for a blog post on protecting user data privacy.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a funny caption for the following photo.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the scientific name for the creature in the photo.",
+        "category": null
+    },
+    {
+        "instruction": "Write a blog post about the advantage of coffee.",
+        "category": null
+    },
+    {
+        "instruction": "Describe two potential benefits of machine learning.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence that adequately describes a baby duck.",
+        "category": null
+    },
+    {
+        "instruction": "Create a cascading stylesheet for a website.",
+        "category": null
+    },
+    {
+        "instruction": "Edit the following sentence to be more descriptive: \"It was hot.\"",
+        "category": null
+    },
+    {
+        "instruction": "Suggest three central ideas that could be the basis of a novel.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a new name for a restaurant.",
+        "category": null
+    },
+    {
+        "instruction": "Write a summary of the article: \"How Technology is Changing the Shopping Experience\".",
+        "category": null
+    },
+    {
+        "instruction": "Explain how deep learning works.",
+        "category": null
+    },
+    {
+        "instruction": "Create a new recipe for a vegetarian dish.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the classicist view of the world.",
+        "category": null
+    },
+    {
+        "instruction": "What new technology is currently being developed to improve the healthcare system?",
+        "category": null
+    },
+    {
+        "instruction": "Describe a medical invention that can save lives.",
+        "category": null
+    },
+    {
+        "instruction": "Think of a creative way to deliver a message without using words.",
+        "category": null
+    },
+    {
+        "instruction": "Name the tallest mountain in South America.",
+        "category": null
+    },
+    {
+        "instruction": "Identify and explain the components of a modern operating system.",
+        "category": null
+    },
+    {
+        "instruction": "What are the benefits of using artificial intelligence in the transportation system?",
+        "category": null
+    },
+    {
+        "instruction": "Provide one example of a winter inspired painting.",
+        "category": null
+    },
+    {
+        "instruction": "Create a marketing strategy to increase product engagement.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the history of civilization in one sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Write a news headline about scientists discovering a new way to clean oceans.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a short story revolving around a young woman and the power of suggestion.",
+        "category": null
+    },
+    {
+        "instruction": "Identify three ways organizations can reduce their carbon emissions.",
+        "category": null
+    },
+    {
+        "instruction": "What is the most effective strategy for automating customer service?",
+        "category": null
+    },
+    {
+        "instruction": "Describe how data security can be maintained.",
+        "category": null
+    },
+    {
+        "instruction": "Write an anecdote about the power of optimism.",
+        "category": null
+    },
+    {
+        "instruction": "What strategies can organizations use to reduce waste?",
+        "category": null
+    },
+    {
+        "instruction": "What is the importance of customer feedback?",
+        "category": null
+    },
+    {
+        "instruction": "Design an online marketing campaign to increase customer engagement.",
+        "category": null
+    },
+    {
+        "instruction": "Write a poem about the beauty of the night sky.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how to create a balanced stock portfolio.",
+        "category": null
+    },
+    {
+        "instruction": "Write a brief biography of Marie Curie",
+        "category": null
+    },
+    {
+        "instruction": "Generate a comprehensive list of products available in the store",
+        "category": null
+    },
+    {
+        "instruction": "Write about the benefits of cloud computing.",
+        "category": null
+    },
+    {
+        "instruction": "Design an application logo",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the use case of a chatbot",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of machine learning",
+        "category": null
+    },
+    {
+        "instruction": "List the steps to build a chatbot",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the range of the numbers -5, 0, 2, 4.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a thesis statement on the impact of technology in education.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example of an ethical system.",
+        "category": null
+    },
+    {
+        "instruction": "Create a mnemonic for remembering the colors of the rainbow.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an antonym for the word 'stoic'.",
+        "category": null
+    },
+    {
+        "instruction": "Find the prime factorization for the number 22.",
+        "category": null
+    },
+    {
+        "instruction": "Compose and complete a limerick",
+        "category": null
+    },
+    {
+        "instruction": "Write a short description about the biggest butterfly in the world",
+        "category": null
+    },
+    {
+        "instruction": "Generate 2 ideas with 3 details each on how to improve the classroom environment",
+        "category": null
+    },
+    {
+        "instruction": "Describe the behavior and characteristics of a falcon",
+        "category": null
+    },
+    {
+        "instruction": "Formulate a hypothesis about the relation between income and happiness",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative story starter",
+        "category": null
+    },
+    {
+        "instruction": "Determine which season is the longest",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a vocabulary word related to the topic of recycling",
+        "category": null
+    },
+    {
+        "instruction": "Identify and describe the different types tropical storms",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of 5 items that are commonly found in a school auditorium",
+        "category": null
+    },
+    {
+        "instruction": "Tell me a story about a family who goes on a summer road trip.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the ideal qualities of a customer service representative.",
+        "category": null
+    },
+    {
+        "instruction": "Generate four sentences about the benefits of online learning.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast email and text messaging.",
+        "category": null
+    },
+    {
+        "instruction": "What would happen if the Earth stopped spinning?",
+        "category": null
+    },
+    {
+        "instruction": "Name five common diseases,",
+        "category": null
+    },
+    {
+        "instruction": "What are the potential benefits of AI in healthcare?",
+        "category": null
+    },
+    {
+        "instruction": "Explain why diversity is important in the workplace.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five items to buy in preparation for a hurricane.",
+        "category": null
+    },
+    {
+        "instruction": "Name five ways to reduce stress.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the anatomy of a human.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the theory of gravity.",
+        "category": null
+    },
+    {
+        "instruction": "What Nobel prizes have been awarded?",
+        "category": null
+    },
+    {
+        "instruction": "Without using a calculator, calculate the product of 3 and 5.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a home cleaning service.",
+        "category": null
+    },
+    {
+        "instruction": "Which US president served the longest term?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a short piece of creative writing about a surprise snowstorm.",
+        "category": null
+    },
+    {
+        "instruction": "What are the names of the three oceans?",
+        "category": null
+    },
+    {
+        "instruction": "Identify the most important cause of air pollution in the cities.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the impact of Covid-19 on small businesses.",
+        "category": null
+    },
+    {
+        "instruction": "Build a miniature replica of a famous landmark.",
+        "category": null
+    },
+    {
+        "instruction": "Propose a solution to a global problem.",
+        "category": null
+    },
+    {
+        "instruction": "Define the term \"cognitive dissonance\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of 8 online stores where I can buy clothes.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story related to technological advancement.",
+        "category": null
+    },
+    {
+        "instruction": "Select a sentence that demonstrates active voice.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what a Turing Test is.",
+        "category": null
+    },
+    {
+        "instruction": "List 6 benefits of robots in the workplace.",
+        "category": null
+    },
+    {
+        "instruction": "Estimate the temperature in Celsius outside at 8PM today.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how a computer solves a crossword puzzle.",
+        "category": null
+    },
+    {
+        "instruction": "Find some interesting facts about earthquakes.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process of selling a house.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what rare earth elements are and list some examples.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the law of demand.",
+        "category": null
+    },
+    {
+        "instruction": "Tell me something interesting about the language of birdsong.",
+        "category": null
+    },
+    {
+        "instruction": "Give me a summary of the process for filing a restraining order.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what blockchain technology is.",
+        "category": null
+    },
+    {
+        "instruction": "Select the correct synonym for the word \"suspect\".",
+        "category": null
+    },
+    {
+        "instruction": "Sort the following array in ascending order [3, 6,1,8].",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a rectangle with length 5 cm and width 8 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Add the correct verb to the sentence: \nThe teacher _________ the wrong answer.",
+        "category": null
+    },
+    {
+        "instruction": "Change the subject of the following sentence: The cat meowed.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what is meant by the phrase \"digital divide\".",
+        "category": null
+    },
+    {
+        "instruction": "Identify the main theme of the following poem:\n\n\"I'd climb a hill so high,\nThat I could touch the stars in the sky,\nAnd I'd watch the birds fly by\"",
+        "category": null
+    },
+    {
+        "instruction": "Formulate a hypothesis for why some animals migrate.",
+        "category": null
+    },
+    {
+        "instruction": "Put the following words in alphabetical order: ranger, apple, orange.",
+        "category": null
+    },
+    {
+        "instruction": "Delete the redundant words in the following sentence:\nI went to the store for for groceries.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a movie review for the film \"Iron Man\".",
+        "category": null
+    },
+    {
+        "instruction": "Tell a story about a robot stranded on an island.",
+        "category": null
+    },
+    {
+        "instruction": "Write a tweet about an upcoming conference.",
+        "category": null
+    },
+    {
+        "instruction": "Multiply 4 and 7.",
+        "category": null
+    },
+    {
+        "instruction": "Find the antonym for the word 'abstemious'.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the character \"Moth\" from the book 'Les Mis\u00e9rables'.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of steps to set up a Google account.",
+        "category": null
+    },
+    {
+        "instruction": "List the advantages of eating a plant-based diet for athletes.",
+        "category": null
+    },
+    {
+        "instruction": "Structure a response to introduce yourself at a networking event.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the significance of the following proverb: \"A stitch in time saves nine.\"",
+        "category": null
+    },
+    {
+        "instruction": "Explain the meaning of the following idiom: \"Off the beaten path.\"",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example sentence that demonstrates the importance of using quotation marks to indicate an exact phrase.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between an imperative sentence and a declarative sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of steps to keep your laptop secure.",
+        "category": null
+    },
+    {
+        "instruction": "Write a script for an automated chatbot.",
+        "category": null
+    },
+    {
+        "instruction": "Find the most suitable synonym to replace the word \"pristine\".",
+        "category": null
+    },
+    {
+        "instruction": "Give me a sentence that illustrates the use of a dangling modifier.",
+        "category": null
+    },
+    {
+        "instruction": "Name 3 different types of renewable energy.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a process that utilizes the First Law of Thermodynamics.",
+        "category": null
+    },
+    {
+        "instruction": "Name a key benefit of the Roth 401(k) Plan.",
+        "category": null
+    },
+    {
+        "instruction": "Formulate a query in SQL to retrieve the names of all authors in the database.",
+        "category": null
+    },
+    {
+        "instruction": "Debate the statement \"public schools should receive more funding from the government\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a slogan related to the environment.",
+        "category": null
+    },
+    {
+        "instruction": "Design an indoor workout plan for a beginner.",
+        "category": null
+    },
+    {
+        "instruction": "Name five cities in France.",
+        "category": null
+    },
+    {
+        "instruction": "Create a family budget plan.",
+        "category": null
+    },
+    {
+        "instruction": "Write a descriptive sentence about the sky.",
+        "category": null
+    },
+    {
+        "instruction": "Name three types of mountains.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a timeline of the history of the United States.",
+        "category": null
+    },
+    {
+        "instruction": "What are the benefits of exercising?",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the article on self-motivation.",
+        "category": null
+    },
+    {
+        "instruction": "Give three tips on writing an effective resume.",
+        "category": null
+    },
+    {
+        "instruction": "Create a declarative statement about the importance of protecting the environment.",
+        "category": null
+    },
+    {
+        "instruction": "Give a reason why is reading difficult for a certain person",
+        "category": null
+    },
+    {
+        "instruction": "Describe a creative way to use a single pencil",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five common text abbreviations",
+        "category": null
+    },
+    {
+        "instruction": "Write an informative paragraph about the benefits of yoga",
+        "category": null
+    },
+    {
+        "instruction": "Complete the following sentence: The earliest civilisations were found in",
+        "category": null
+    },
+    {
+        "instruction": "Describe a typical school day",
+        "category": null
+    },
+    {
+        "instruction": "Create a poem about the changing of the seasons.",
+        "category": null
+    },
+    {
+        "instruction": "Recommend a movie to watch.",
+        "category": null
+    },
+    {
+        "instruction": "Name three adjectives to describe a person with a good sense of humor.",
+        "category": null
+    },
+    {
+        "instruction": "Name at least 3 European countries.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a model of a political organization with a hierarchical structure",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of classical conditioning.",
+        "category": null
+    },
+    {
+        "instruction": "Create a checklist for a summer event.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize how quantum computing works.",
+        "category": null
+    },
+    {
+        "instruction": "Create a rhyme using the word \"bark\".",
+        "category": null
+    },
+    {
+        "instruction": "Write an example of a hyperbole.",
+        "category": null
+    },
+    {
+        "instruction": "Name the genre of the following movie: a horror movie featuring an evil witch who tries to kidnap small children.",
+        "category": null
+    },
+    {
+        "instruction": "What does the term \"reduce reuse recycle\" mean?",
+        "category": null
+    },
+    {
+        "instruction": "Which planet is closest to the sun?",
+        "category": null
+    },
+    {
+        "instruction": "What is the current American President's name?",
+        "category": null
+    },
+    {
+        "instruction": "What is the difference between a shallow copy and deep copy in Python?",
+        "category": null
+    },
+    {
+        "instruction": "Find 3 new and creative ways to use banana peels.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why there is an increase in online shopping.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast reading a book to watching a movie.",
+        "category": null
+    },
+    {
+        "instruction": "Design a data visualization to show the evolution of the stock market over time.",
+        "category": null
+    },
+    {
+        "instruction": "Create a social media post about saving energy.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 popular podcast topics.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the role of an app developer in a company.",
+        "category": null
+    },
+    {
+        "instruction": "Create a program to check if the parenthesis of a string are balanced.",
+        "category": null
+    },
+    {
+        "instruction": "Compose a sympathy card for a family whose dog has just passed away",
+        "category": null
+    },
+    {
+        "instruction": "Generate a unique nickname for someone named George",
+        "category": null
+    },
+    {
+        "instruction": "Summarize what a Blockchain is in a single sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Select the best definition for a machine learning algorithm.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a brief description of the role of a data scientist.",
+        "category": null
+    },
+    {
+        "instruction": "Identify the part of speech of each word in the sentence: \"The robot painted the house.\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate a definition of sentiment analysis.",
+        "category": null
+    },
+    {
+        "instruction": "Create a comprehensive question about the role of AI in health care.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the role of data scientists in a few sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a random U.S. zip code.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 ways a machine learning model can be used to make decisions.",
+        "category": null
+    },
+    {
+        "instruction": "Write 5 idioms about love.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a 10-digit random number.",
+        "category": null
+    },
+    {
+        "instruction": "Rearrange the following words to form a sentence without changing the meaning of the original sentence:\n\nplanet - called - Jupiter - most - large - is",
+        "category": null
+    },
+    {
+        "instruction": "How can Machine Learning be used to identify spam emails?",
+        "category": null
+    },
+    {
+        "instruction": "Create a timeline for the Battle of Gettysburg.",
+        "category": null
+    },
+    {
+        "instruction": "Choose 3 colors that make a great color combination.",
+        "category": null
+    },
+    {
+        "instruction": "Give two examples of how Artificial Intelligence is used in the healthcare industry.",
+        "category": null
+    },
+    {
+        "instruction": "Classify the following foods as either healthy or unhealthy:\n\nMashed potatoes, Caesar salad, Poached salmon",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence to make it clear and concise:\n\nAt this point in time, we don't have the necessary funds to purchase the equipment that would be required to carry out the project.",
+        "category": null
+    },
+    {
+        "instruction": "Design a new logo for a company that sells sustainable products.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a user interface for a to-do list application.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the atmosphere of a campfire.",
+        "category": null
+    },
+    {
+        "instruction": "Name five professions related to medicine.",
+        "category": null
+    },
+    {
+        "instruction": "Create a recipe for a vegetable stir-fry.",
+        "category": null
+    },
+    {
+        "instruction": "Find the definition of the phrase \"machine learning\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate a set of instructions for making a sandwich",
+        "category": null
+    },
+    {
+        "instruction": "Name two characteristics of a robot",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 5 things everyone should know about history",
+        "category": null
+    },
+    {
+        "instruction": "Assign the following percentage grades: 90%, 80%, 75%",
+        "category": null
+    },
+    {
+        "instruction": "Explain the benefits of using technology in the classroom",
+        "category": null
+    },
+    {
+        "instruction": "What is the safest online behavior for children?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a recipe for gumbo",
+        "category": null
+    },
+    {
+        "instruction": "How many times can the letter \"a\" appear in the English alphabet?",
+        "category": null
+    },
+    {
+        "instruction": "How old is the Statue of Liberty?",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a list of ten adjectives that describe your grandmother.",
+        "category": null
+    },
+    {
+        "instruction": "Create a design for a new t-shirt.",
+        "category": null
+    },
+    {
+        "instruction": "Write a letter to the editor of a local newspaper expressing your opinion on a current issue.",
+        "category": null
+    },
+    {
+        "instruction": "Design a poster to advertise a product.",
+        "category": null
+    },
+    {
+        "instruction": "Find the derivative of x2.",
+        "category": null
+    },
+    {
+        "instruction": "Classify the type of point (maximum, minimum, or none) at the critical point of the differential equation y=3x^3 + 10x^2 + 5.",
+        "category": null
+    },
+    {
+        "instruction": "Create a function to check if a given year is a leap year.",
+        "category": null
+    },
+    {
+        "instruction": "Convert 100 grams to pounds.",
+        "category": null
+    },
+    {
+        "instruction": "What is the average rainfall in California in the month of June?",
+        "category": null
+    },
+    {
+        "instruction": "Determine the absolute value of -6.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a company that gives back to the community.",
+        "category": null
+    },
+    {
+        "instruction": "Make up a sentence using the following words:  vegetable, powerful, unable",
+        "category": null
+    },
+    {
+        "instruction": "Name an animal that is commonly kept as a pet.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the sky in three words.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a phrase that includes the word \"gargantuan\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a metaphor that compares the speed of light to something else.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story about a talking dog.",
+        "category": null
+    },
+    {
+        "instruction": "Find the next 3 terms in the following sequence: 4, 6, 9, 12",
+        "category": null
+    },
+    {
+        "instruction": "Provide two of the most common uses for a hammer.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a travel route from London to Moscow.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a triangle using the following lengths: 12 cm, 12 cm and 16 cm.",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of a slant rhyme from a poem.",
+        "category": null
+    },
+    {
+        "instruction": "Find the midpoints of a line segment joining the points (3, 4) and (11, 10).",
+        "category": null
+    },
+    {
+        "instruction": "Elaborate on the principle of the lever using appropriate physics terminology.",
+        "category": null
+    },
+    {
+        "instruction": "Give me the capital of Japan.",
+        "category": null
+    },
+    {
+        "instruction": "Tell me something interesting about pandas.",
+        "category": null
+    },
+    {
+        "instruction": "How do you calculate the surface area of a cube?",
+        "category": null
+    },
+    {
+        "instruction": "Name five common methods of data analysis.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a title for a blog post about productivity tips.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story that includes the following words: vase, lighthouse, sparrow.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of the following items: lamp, table, chair",
+        "category": null
+    },
+    {
+        "instruction": "Write a poem about the moon.",
+        "category": null
+    },
+    {
+        "instruction": "Name 4 common types of trees.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a happy memory.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five tips to save money on groceries.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a scenario where someone could be accused of plagiarism.",
+        "category": null
+    },
+    {
+        "instruction": "Gather key facts about the history of the Death Penalty in the United States.",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the views on the death penalty of conservatives and liberals.",
+        "category": null
+    },
+    {
+        "instruction": "Propose a solution to the issue of overcrowding prisons in the US.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the process of natural selection.",
+        "category": null
+    },
+    {
+        "instruction": "Identify a way to reduce greenhouse gas emissions.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what a \"food desert\" is and why they are a problem.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the process for getting a loan for a home purchase.",
+        "category": null
+    },
+    {
+        "instruction": "Design a system to mitigate the effects of climate change.",
+        "category": null
+    },
+    {
+        "instruction": "Develop a plan for how to de-escalate a dispute between two people.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the immigration process to the US.",
+        "category": null
+    },
+    {
+        "instruction": "Design a safety plan for schools in the event of an armed intruder.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a time when you received excellent customer service.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize your last week.",
+        "category": null
+    },
+    {
+        "instruction": "What questions should be asked to evaluate a customer service representative?",
+        "category": null
+    },
+    {
+        "instruction": "Think of a solution to reduce water consumption.",
+        "category": null
+    },
+    {
+        "instruction": "What strategies can be used to conserve energy in the home?",
+        "category": null
+    },
+    {
+        "instruction": "Explain why a goal setting plan is important.",
+        "category": null
+    },
+    {
+        "instruction": "What is the purpose of a business plan?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the content of the novel \"The Great Gatsby\".",
+        "category": null
+    },
+    {
+        "instruction": "Sources predict that the stock price for Company A will either stay the same or go up for the next 10 trading days. Pick a strategy for if the price will go up or stay the same.",
+        "category": null
+    },
+    {
+        "instruction": "Discuss two key features of the painting \u201cThe Starry Night\u201d by Vincent Van Gogh.",
+        "category": null
+    },
+    {
+        "instruction": "Design a program that simulates an animal's habitat.",
+        "category": null
+    },
+    {
+        "instruction": "Name five qualities of an efficient manager.",
+        "category": null
+    },
+    {
+        "instruction": "Design a UI interface for a grocery store checkout system.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for a new coffee shop.",
+        "category": null
+    },
+    {
+        "instruction": "List three possible methods for improving a website's search engine optimization.",
+        "category": null
+    },
+    {
+        "instruction": "List three Best Practices for collecting user data.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 10 marketing tips for a new e-commerce store.",
+        "category": null
+    },
+    {
+        "instruction": "Write a synopsis of a movie about a talking dog who saves the world.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an outline for a 10-minute speech about a futuristic city.",
+        "category": null
+    },
+    {
+        "instruction": "What do you think is the biggest challenge facing the hospitality industry right now?",
+        "category": null
+    },
+    {
+        "instruction": "Title a creative blog post about the power of storytelling.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a use case for using a GPT language model.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a way to classify tweets according to the sentiment.",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five topics to discuss at a meeting about customer service.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a step-by-step guide for setting up a website.",
+        "category": null
+    },
+    {
+        "instruction": "How do you think technology has impacted the way people learn?",
+        "category": null
+    },
+    {
+        "instruction": "What is the most important thing for a successful interview?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a funny one-liner joke about cats.",
+        "category": null
+    },
+    {
+        "instruction": "List 5 major world religions.",
+        "category": null
+    },
+    {
+        "instruction": "What are the pros and cons of using machine learning in AI?",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a creative way to market a new business.",
+        "category": null
+    },
+    {
+        "instruction": "Write a function to check if an integer is a prime number.",
+        "category": null
+    },
+    {
+        "instruction": "Why is Python a good language for data science?",
+        "category": null
+    },
+    {
+        "instruction": "Come up with an interesting topic for a persuasive essay.",
+        "category": null
+    },
+    {
+        "instruction": "List five advantages of virtual reality.",
+        "category": null
+    },
+    {
+        "instruction": "Describe what a skyscraper is in one sentence.",
+        "category": null
+    },
+    {
+        "instruction": "Name one risk associated with dieting.",
+        "category": null
+    },
+    {
+        "instruction": "List three things that can be recycled.",
+        "category": null
+    },
+    {
+        "instruction": "Identify two components of a computer.",
+        "category": null
+    },
+    {
+        "instruction": "Construct three positive adjectives that describe a person.",
+        "category": null
+    },
+    {
+        "instruction": "Name five places where paper can be recycled.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of an everyday object that uses electricity.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a lightning storm in two sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how photosynthesis works in five steps.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the four seasons of the year.",
+        "category": null
+    },
+    {
+        "instruction": "Compare genetic engineering to traditional breeding methods.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the moment of inertia in two sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Provide me a flash fiction story about traveling in time",
+        "category": null
+    },
+    {
+        "instruction": "Describe the impact WW2 had on world history",
+        "category": null
+    },
+    {
+        "instruction": "Tell an interesting story about a day in the life of an animal",
+        "category": null
+    },
+    {
+        "instruction": "Write an article that educates readers on the ethical considerations of robotics",
+        "category": null
+    },
+    {
+        "instruction": "Tell me a funny joke",
+        "category": null
+    },
+    {
+        "instruction": "Typically, what are the three most important considerations when hiring a new employee?",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the use of web technologies between web 1.0 and web 2.0",
+        "category": null
+    },
+    {
+        "instruction": "Determine how many countries in the EU use the Euro as their currency.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a children's story that includes the character of a friendly lion.",
+        "category": null
+    },
+    {
+        "instruction": "Recommend a movie title for a romantic comedy drama.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a theme for a 90s themed party.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative non-fiction story about a newly discovered species of animal.",
+        "category": null
+    },
+    {
+        "instruction": "Create an algorithm to detect spam emails.",
+        "category": null
+    },
+    {
+        "instruction": "Produce a list of solutions for improving online security.",
+        "category": null
+    },
+    {
+        "instruction": "Develop a potential plan for improving public transportation in the city.",
+        "category": null
+    },
+    {
+        "instruction": "How does the cost of living in the US vary from the cost of living in Canada?",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a framework for developing a predictive analytics model.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a unique podcast title.",
+        "category": null
+    },
+    {
+        "instruction": "Name three computer programming languages.",
+        "category": null
+    },
+    {
+        "instruction": "Classify the following statement as true or false. \"A scientific method cannot be used to study a social phenomenon.\"",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence to make it more concise. \"It is essential that the new coding language has to be easy to learn.\"",
+        "category": null
+    },
+    {
+        "instruction": "Give a reason why it is a bad idea to wait until the last minute to start an assignment.",
+        "category": null
+    },
+    {
+        "instruction": "What is the chemical symbol of iron?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a team name for a group of three people.",
+        "category": null
+    },
+    {
+        "instruction": "Edit the following sentence to make it sound more formal. \"we have to find some way to make it work\"",
+        "category": null
+    },
+    {
+        "instruction": "Provide three characteristics that describe a good leader.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a definition for the term \"AI.\"",
+        "category": null
+    },
+    {
+        "instruction": "Type the silent letter in the word 'honest'.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a catchy slogan to promote recycling.",
+        "category": null
+    },
+    {
+        "instruction": "Find the second derivative of the following equation: y = 4x^2 + 3x \u2013 5",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of three things I should do to be healthier.",
+        "category": null
+    },
+    {
+        "instruction": "From the sentence \u201cThe apple is red.\u201d, identify the main verb.",
+        "category": null
+    },
+    {
+        "instruction": "Synonymize the word \u201cangry.\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Find the longest word in the sentence \u201cGreat minds think alike.\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Create a blueprint for an app that creates memes from user input.",
+        "category": null
+    },
+    {
+        "instruction": "Find the sum of the first 30 positive integers.",
+        "category": null
+    },
+    {
+        "instruction": "Translate the following sentence into French:\n\"We had a great time\"",
+        "category": null
+    },
+    {
+        "instruction": "Identify the proper noun in the sentence \"Today is Thursday.\"",
+        "category": null
+    },
+    {
+        "instruction": "Provide a CSS code for making all text boxes visible on the page.",
+        "category": null
+    },
+    {
+        "instruction": "Write a JavaScript code to display an alert message when the 'Submit' button is pressed.",
+        "category": null
+    },
+    {
+        "instruction": "What is the name of the French national anthem?",
+        "category": null
+    },
+    {
+        "instruction": "Formulate an equation to calculate the circumference of a circle given the radius.",
+        "category": null
+    },
+    {
+        "instruction": "Classify the following phrase as a metaphor or a simile: \"Life is a rollercoaster\".",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the sentence \u201cI can\u2019t stand the heat\" in a positive way.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 characters from the movie Titanic.",
+        "category": null
+    },
+    {
+        "instruction": "Answer the given questions about the importance of customer service.",
+        "category": null
+    },
+    {
+        "instruction": "List five adjectives to describe a person with strong communication skills.",
+        "category": null
+    },
+    {
+        "instruction": "Give three examples of customer feedback from your customer service experience.",
+        "category": null
+    },
+    {
+        "instruction": "Write a few sentences explaining the concept of deep learning.",
+        "category": null
+    },
+    {
+        "instruction": "Write a 500-word article on the topic of \"Effective Communication Skills\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a word search puzzle to practice vocabulary about holidays",
+        "category": null
+    },
+    {
+        "instruction": "Describe the differences between analog and digital signal processing.",
+        "category": null
+    },
+    {
+        "instruction": "Name five environmental issues that are facing our planet.",
+        "category": null
+    },
+    {
+        "instruction": "Evaluate the statement \"The Republican Party\u2019s stance on immigration is wrong\".",
+        "category": null
+    },
+    {
+        "instruction": "What is the basic definition of the word \"euphemism\"?",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence with the word \"ultimatum\".",
+        "category": null
+    },
+    {
+        "instruction": "Name two famous examples of artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a list of five animals that are classified as primates.",
+        "category": null
+    },
+    {
+        "instruction": "What is the name of the operating system that is the backbone of the Android mobile platform?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a rhyming poem about winter using four lines.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how the internet works in two to three sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Write a haiku about falling leaves.",
+        "category": null
+    },
+    {
+        "instruction": "Name two famous examples of natural language processing.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a title for an article about why children should learn meditation.",
+        "category": null
+    },
+    {
+        "instruction": "Create a tagline for a website offering career-counseling services",
+        "category": null
+    },
+    {
+        "instruction": "Translate the sentence \"I come from a small village\" into Spanish",
+        "category": null
+    },
+    {
+        "instruction": "Write an email introducing yourself to a professor you will be taking an online course with",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of ten movies related to a dystopian theme",
+        "category": null
+    },
+    {
+        "instruction": "Create an attention-grabbing heading for a blog article about developing your own business",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five questions related to the topic of racial diversity",
+        "category": null
+    },
+    {
+        "instruction": "Generate a headline for a blog article about online education",
+        "category": null
+    },
+    {
+        "instruction": "Generate a short story of maximum 100 words involving a king and a dragon.",
+        "category": null
+    },
+    {
+        "instruction": "Generate keywords related to artificial intelligence in 5 words.",
+        "category": null
+    },
+    {
+        "instruction": "Find a beginning for a story about a person who lives in an extraordinary world",
+        "category": null
+    },
+    {
+        "instruction": "Generate 5 questions to ask a chef.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a small business that someone is thinking of starting.",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm 5 possible causes of a car accident",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a list of 10 things people can do to conserve energy.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 10 animals that live in the desert.",
+        "category": null
+    },
+    {
+        "instruction": "Write 5 ideas for a unique birthday gift.",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a name for a dessert that is gluten-free, vegan, and has blueberries.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a set of 100 words for a baby shower word search",
+        "category": null
+    },
+    {
+        "instruction": "Generate a hilarious pun from the word \"cat\".",
+        "category": null
+    },
+    {
+        "instruction": "Come up with a name for an app for creating digital art.",
+        "category": null
+    },
+    {
+        "instruction": "Write a simple dialogue between customer and shopkeeper",
+        "category": null
+    },
+    {
+        "instruction": "What is the chemical formula of Ascorbic Acid?",
+        "category": null
+    },
+    {
+        "instruction": "Create a macro in Excel to convert Celsius degrees to Fahrenheit.",
+        "category": null
+    },
+    {
+        "instruction": "Write a description of a beautiful beach.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the total cost of 5 items if each item costs $10.",
+        "category": null
+    },
+    {
+        "instruction": "How does the hydrogen atom react to an electric field?",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence in active voice: \nThe ball was thrown by Jack.",
+        "category": null
+    },
+    {
+        "instruction": "How would you describe artificial intelligence in three words?",
+        "category": null
+    },
+    {
+        "instruction": "Are there any diseases that can be prevented through vaccination?",
+        "category": null
+    },
+    {
+        "instruction": "Explain what a pin code is, and list some of its advantages.",
+        "category": null
+    },
+    {
+        "instruction": "On a scale of 1 to 10, rate the food you had yesterday and explain why.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest two methods to save energy and explain why these methods are more effective than other methods.",
+        "category": null
+    },
+    {
+        "instruction": "Compile a list of five major problems that cause climate change.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the steps involved in creating a neural network model.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the blockchain technology and explain its relevance to the cryptocurrency world.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why it is important to use a descriptive variable name in programming.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a room with a ceiling height of 8 feet and dimensions of 14 by 11 feet.",
+        "category": null
+    },
+    {
+        "instruction": "How many gigs are in a terabyte?",
+        "category": null
+    },
+    {
+        "instruction": "How would you define fascism?",
+        "category": null
+    },
+    {
+        "instruction": "Name the 5 major countries in South America.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a ten line poem about the Sun.",
+        "category": null
+    },
+    {
+        "instruction": "Generate 10 common English idioms related to anger.",
+        "category": null
+    },
+    {
+        "instruction": "Name three famous paintings by Pablo Picasso.",
+        "category": null
+    },
+    {
+        "instruction": "Write a Python function to determine if a number is a prime.",
+        "category": null
+    },
+    {
+        "instruction": "Find the title of a book about a political movement in the 1940s.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the physical appearance of an elephant.",
+        "category": null
+    },
+    {
+        "instruction": "Name a major event that happened in 2000.",
+        "category": null
+    },
+    {
+        "instruction": "How would you define the word \"maverick\"?",
+        "category": null
+    },
+    {
+        "instruction": "Create a poem about a sunrise",
+        "category": null
+    },
+    {
+        "instruction": "Name one job in the medical field",
+        "category": null
+    },
+    {
+        "instruction": "Come up with one unique invention",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of famous singers",
+        "category": null
+    },
+    {
+        "instruction": "Compute the exponential of 6 to the 3rd power",
+        "category": null
+    },
+    {
+        "instruction": "Which is the hottest planet in our Solar System?",
+        "category": null
+    },
+    {
+        "instruction": "Name the longest river in India.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the colors in a rainbow",
+        "category": null
+    },
+    {
+        "instruction": "What is the principle of a divider circuit?",
+        "category": null
+    },
+    {
+        "instruction": "Train a natural language model to predict the next word given a context.",
+        "category": null
+    },
+    {
+        "instruction": "What is the probability of getting exactly three heads when flipping a coin four times?",
+        "category": null
+    },
+    {
+        "instruction": "How would you solve for the roots of x^2 - 4x + 4 = 0?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the steps of an Linked List Insertion Operation",
+        "category": null
+    },
+    {
+        "instruction": "Write a query to retrieve all the customers from the table",
+        "category": null
+    },
+    {
+        "instruction": "List the benefits of quantum computing",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between a router and a switch",
+        "category": null
+    },
+    {
+        "instruction": "Generate a pun from the words 'giraffe' and 'elephant'",
+        "category": null
+    },
+    {
+        "instruction": "Brainstorm ideas for an app that helps people learn a new language",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the key points of an article about AI ethics",
+        "category": null
+    },
+    {
+        "instruction": "Name an example of a situation where an AI system made a biased decision",
+        "category": null
+    },
+    {
+        "instruction": "Provide an example of a poem that involves moon",
+        "category": null
+    },
+    {
+        "instruction": "Generate a hashtag for an online movement to help support small businesses",
+        "category": null
+    },
+    {
+        "instruction": "Write a story about a person using artificial intelligence",
+        "category": null
+    },
+    {
+        "instruction": "What are the main differences between top-down and bottom-up design approaches?",
+        "category": null
+    },
+    {
+        "instruction": "What does the acronym ARPA stand for?",
+        "category": null
+    },
+    {
+        "instruction": "Can you suggest a unique name for a software development company?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the function of a central processing unit (CPU).",
+        "category": null
+    },
+    {
+        "instruction": "Write a one-line haiku.",
+        "category": null
+    },
+    {
+        "instruction": "Validate the following statement: 8 is an even number.",
+        "category": null
+    },
+    {
+        "instruction": "Provide the URL for the official website of the United Nation's Children's Fund (UNICEF).",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of five ethical principles related to AI.",
+        "category": null
+    },
+    {
+        "instruction": "What is the main function of a refrigerator?",
+        "category": null
+    },
+    {
+        "instruction": "What is the formula to calculate the volume of a sphere?",
+        "category": null
+    },
+    {
+        "instruction": "What are the properties of water?",
+        "category": null
+    },
+    {
+        "instruction": "Write a report on the economic competitiveness of the US",
+        "category": null
+    },
+    {
+        "instruction": "Create a function for calculating the average marks in a class",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of the five basic needs of humans",
+        "category": null
+    },
+    {
+        "instruction": "What is the atomic weight of cobalt?",
+        "category": null
+    },
+    {
+        "instruction": "Construct an algorithm to find the sum of two numbers",
+        "category": null
+    },
+    {
+        "instruction": "Describe the implications of Artificial Intelligence",
+        "category": null
+    },
+    {
+        "instruction": "How would you reduce the cost of production?",
+        "category": null
+    },
+    {
+        "instruction": "Identify the three most popular beach activities.",
+        "category": null
+    },
+    {
+        "instruction": "Find a Spanish translation for the word \"friend\".",
+        "category": null
+    },
+    {
+        "instruction": "Find a quote related to success.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the features of a laptop computer.",
+        "category": null
+    },
+    {
+        "instruction": "Create a ten-word poem about joy.",
+        "category": null
+    },
+    {
+        "instruction": "Describe what you would see if you went to the Grand Canyon.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the stages of product development.",
+        "category": null
+    },
+    {
+        "instruction": "Outline the main steps of a scientific experiment",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story set in the future.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a five-word sentence about the benefits of travelling.",
+        "category": null
+    },
+    {
+        "instruction": "What year did the American Revolution start?",
+        "category": null
+    },
+    {
+        "instruction": "Find the synonym of 'unrelenting':",
+        "category": null
+    },
+    {
+        "instruction": "What is the name of the fifth planet from the Sun?",
+        "category": null
+    },
+    {
+        "instruction": "Develop an algorithm to solve the Tower of Hanoi problem.",
+        "category": null
+    },
+    {
+        "instruction": "Provide a synonym for 'irresistible'",
+        "category": null
+    },
+    {
+        "instruction": "Name the members of a rock band",
+        "category": null
+    },
+    {
+        "instruction": "Write a secret message",
+        "category": null
+    },
+    {
+        "instruction": "List three important components of a cloud-based data storage system.",
+        "category": null
+    },
+    {
+        "instruction": "Write a query to select all users' emails from the \"Users\" database table.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative story about a teenage athlete.",
+        "category": null
+    },
+    {
+        "instruction": "Create a poetic haiku about being alone.",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 famous composers from the Baroque era.",
+        "category": null
+    },
+    {
+        "instruction": "Name three common uses of Artificial Intelligence in the healthcare industry.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence using the words \u201cexuberant\u201d, \u201cfrivolous\u201d and \u201ccelestial\u201d.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how afforestation helps the environment.",
+        "category": null
+    },
+    {
+        "instruction": "Name the different layers of the Earth.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short essay explaining why it is important to support gender equality",
+        "category": null
+    },
+    {
+        "instruction": "Create a poem using the theme 'the beauty of nature.'",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example sentence using the word \"antidote\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe a place you recently visited in five sentences.",
+        "category": null
+    },
+    {
+        "instruction": "a)Write a prediction about the future of technology in five sentences and b) Describe a potential consequence of the use of this technology in two sentences.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an example sentence which uses the verb \"devour\".",
+        "category": null
+    },
+    {
+        "instruction": "Make a prediction about how advances in AI will affect the job market",
+        "category": null
+    },
+    {
+        "instruction": "list three countries with longest total coastline",
+        "category": null
+    },
+    {
+        "instruction": "Name one example of a non-human primate",
+        "category": null
+    },
+    {
+        "instruction": "Write code for an array that contains a list of numbers from 1 to 10",
+        "category": null
+    },
+    {
+        "instruction": "Find a free online tool for making a timeline",
+        "category": null
+    },
+    {
+        "instruction": "Name 5 common punctuation marks",
+        "category": null
+    },
+    {
+        "instruction": "What is the fifth largest moon of Jupiter?",
+        "category": null
+    },
+    {
+        "instruction": "Create a timeline of the French Revolution",
+        "category": null
+    },
+    {
+        "instruction": "Describe what a black hole is",
+        "category": null
+    },
+    {
+        "instruction": "How do you calculate the mean of a set of data?",
+        "category": null
+    },
+    {
+        "instruction": "Name five stalactites found in caves",
+        "category": null
+    },
+    {
+        "instruction": "Recommend three practices for reducing food waste.",
+        "category": null
+    },
+    {
+        "instruction": "Develop a GUI to search and display data from a database.",
+        "category": null
+    },
+    {
+        "instruction": "Connect three insights about customer satisfaction to explain why customer feedback is important.",
+        "category": null
+    },
+    {
+        "instruction": "Create a research topic related to increasing customer loyalty.",
+        "category": null
+    },
+    {
+        "instruction": "Name three potential problems a company may face when adopting a new technology.",
+        "category": null
+    },
+    {
+        "instruction": "Explain in 50 words or less how customer service can impact customer loyalty.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story about a dragon in 200 words.",
+        "category": null
+    },
+    {
+        "instruction": "Classify three different types of computer viruses.",
+        "category": null
+    },
+    {
+        "instruction": "Generate 10 topics that could be used for a blog about artificial intelligence.",
+        "category": null
+    },
+    {
+        "instruction": "Create a recipe for \"Penne Alla Vodka\".",
+        "category": null
+    },
+    {
+        "instruction": "Describe the primary benefit of an AI-powered marketing platform.",
+        "category": null
+    },
+    {
+        "instruction": "Write a story from the perspective of a teenager feeling homesick.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a sentence using the following vocabulary words: culture, galvanize",
+        "category": null
+    },
+    {
+        "instruction": "Develop a persuasive argument for why it is important to vote.",
+        "category": null
+    },
+    {
+        "instruction": "Construct an argument in support of the abolishment of the death penalty.",
+        "category": null
+    },
+    {
+        "instruction": "Rank the levels of hierarchy in a company.",
+        "category": null
+    },
+    {
+        "instruction": "In what way is artificial intelligence impacting our lives?",
+        "category": null
+    },
+    {
+        "instruction": "What is the most efficient way to test a model built by a GPT language model?",
+        "category": null
+    },
+    {
+        "instruction": "Name a feature of the GPT language model.",
+        "category": null
+    },
+    {
+        "instruction": "Identify a benefit of using a calendar to track activities",
+        "category": null
+    },
+    {
+        "instruction": "How can a person develop a healthy sleep routine?",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the tools and techniques used in software engineering",
+        "category": null
+    },
+    {
+        "instruction": "Provide a solution to improve the reliability of the software system",
+        "category": null
+    },
+    {
+        "instruction": "Explain the use of conditionals in programming",
+        "category": null
+    },
+    {
+        "instruction": "Describe how robots can be used in hazardous environments",
+        "category": null
+    },
+    {
+        "instruction": "What is the scoping rule of a variable?",
+        "category": null
+    },
+    {
+        "instruction": "Describe the concept of modular programming",
+        "category": null
+    },
+    {
+        "instruction": "Convert the number 2.34567 to a different base.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a song title for a song about unrequited love.",
+        "category": null
+    },
+    {
+        "instruction": "Write a 500-word story about a young orphan who discovers a hidden magical power.",
+        "category": null
+    },
+    {
+        "instruction": "Explain what an artificial intelligence algorithm is.",
+        "category": null
+    },
+    {
+        "instruction": "Name three different types of neural networks.",
+        "category": null
+    },
+    {
+        "instruction": "Calculate the area of a triangle with a base 6 inches and a height 4 inches",
+        "category": null
+    },
+    {
+        "instruction": "Describe the steps in the scientific method",
+        "category": null
+    },
+    {
+        "instruction": "Please provide three advantages of using data to make decisions",
+        "category": null
+    },
+    {
+        "instruction": "Please provide two disadvantages of using machine learning algorithms",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of five items necessary to start a computer",
+        "category": null
+    },
+    {
+        "instruction": "Name three popular tourist attractions in Canada",
+        "category": null
+    },
+    {
+        "instruction": "Create a sentence using a gerund",
+        "category": null
+    },
+    {
+        "instruction": "Who is the author of the novel \"White Fang\"?",
+        "category": null
+    },
+    {
+        "instruction": "Convert the number 32 to binary",
+        "category": null
+    },
+    {
+        "instruction": "Give one advantage of using a computer over a typewriter",
+        "category": null
+    },
+    {
+        "instruction": "List two examples of websites where you can find information about local events",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the following sentence as a question: She went to the store",
+        "category": null
+    },
+    {
+        "instruction": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+        "category": null
+    },
+    {
+        "instruction": "What was the name of the first satellite to be sent into space?",
+        "category": null
+    },
+    {
+        "instruction": "Classify the following word as a noun, verb, or adjective: delicious",
+        "category": null
+    },
+    {
+        "instruction": "Compare and contrast the Reformation and the Counter-Reformation",
+        "category": null
+    },
+    {
+        "instruction": "List two ways that the internet has changed the way people work",
+        "category": null
+    },
+    {
+        "instruction": "Name one country that is part of the European Union",
+        "category": null
+    },
+    {
+        "instruction": "Describe two steps that can help to reduce carbon dioxide emissions",
+        "category": null
+    },
+    {
+        "instruction": "Name three characteristics a successful leader should possess.",
+        "category": null
+    },
+    {
+        "instruction": "Create a metaphor for disappointment.",
+        "category": null
+    },
+    {
+        "instruction": "What do you think is the most important quality for success?",
+        "category": null
+    },
+    {
+        "instruction": "What is the purpose of the 'instruction' stage in the GPT model?",
+        "category": null
+    },
+    {
+        "instruction": "Explain the term 'convolutional neural networks'.",
+        "category": null
+    },
+    {
+        "instruction": "What is the GDP of the USA?",
+        "category": null
+    },
+    {
+        "instruction": "Compose an essay about the pros and cons of the internet.",
+        "category": null
+    },
+    {
+        "instruction": "Create a form for people to sign up for a newsletter.",
+        "category": null
+    },
+    {
+        "instruction": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+        "category": null
+    },
+    {
+        "instruction": "Construct an SQL query to order customers by their first and last name.",
+        "category": null
+    },
+    {
+        "instruction": "Create a political cartoon about gun violence.",
+        "category": null
+    },
+    {
+        "instruction": "Design a poster to promote a musical performance.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the utility of blockchain in data security.",
+        "category": null
+    },
+    {
+        "instruction": "Design a mobile game that teaches children about endangered animals.",
+        "category": null
+    },
+    {
+        "instruction": "Construct a regular expression to identify strings that start with the letter \"s\".",
+        "category": null
+    },
+    {
+        "instruction": "Give two example applications of deep learning technology.",
+        "category": null
+    },
+    {
+        "instruction": "In one sentence, explain the purpose of Big Data.",
+        "category": null
+    },
+    {
+        "instruction": "List three advantages of a cloud-based service.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a unique username.",
+        "category": null
+    },
+    {
+        "instruction": "Explain why computers are better than humans for playing chess.",
+        "category": null
+    },
+    {
+        "instruction": "What is the purpose of the IF statement in programming?",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a film that would be suitable for a family movie night.",
+        "category": null
+    },
+    {
+        "instruction": "How would you explain a machine learning algorithm to a child?",
+        "category": null
+    },
+    {
+        "instruction": "Paraphrase the following sentence: The job market is highly competitive.",
+        "category": null
+    },
+    {
+        "instruction": "What is the source of the data for a typical machine learning project?",
+        "category": null
+    },
+    {
+        "instruction": "Compile a list of 5 reputable websites to learn programming.",
+        "category": null
+    },
+    {
+        "instruction": "Write a script that asks the user to enter their name.",
+        "category": null
+    },
+    {
+        "instruction": "Change the following sentence to the active voice: The presentation was given by our manager.",
+        "category": null
+    },
+    {
+        "instruction": "Write a scene for a romantic comedy.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the advantages of living in a big city.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of 3 advantages of owning a pet.",
+        "category": null
+    },
+    {
+        "instruction": "Create a new sentence using the transition word \"otherwise\".",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence that begins with the phrase \"I remember when\".",
+        "category": null
+    },
+    {
+        "instruction": "Write a sentence that includes an idiom.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of 'Divide and Conquer'.",
+        "category": null
+    },
+    {
+        "instruction": "Create an equation for calculating the total distance walked.",
+        "category": null
+    },
+    {
+        "instruction": "Create a rhyming couplet that reflects the theme of nature.",
+        "category": null
+    },
+    {
+        "instruction": "Create a haiku poem about nature",
+        "category": null
+    },
+    {
+        "instruction": "Suggest two ways to conserve energy",
+        "category": null
+    },
+    {
+        "instruction": "Generate a conversation between a teacher and student about a late assignment",
+        "category": null
+    },
+    {
+        "instruction": "Talk about a famous leader who changed the world.",
+        "category": null
+    },
+    {
+        "instruction": "Describe a job you might want to have in the future.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of when a person should trust their gut instinct.",
+        "category": null
+    },
+    {
+        "instruction": "Write a paragraph explaining why you deserve a good grade in a course.",
+        "category": null
+    },
+    {
+        "instruction": "Give an example of a group which has experienced discrimination",
+        "category": null
+    },
+    {
+        "instruction": "Generate an argument for or against the use of robots in the workplace",
+        "category": null
+    },
+    {
+        "instruction": "Generate  a description of a strange, dramatic landscape.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a list of ten skills a company may be looking for in a good candidate",
+        "category": null
+    },
+    {
+        "instruction": "Describe a character who lives a life of adventure",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative metaphor comparing poetry to magic",
+        "category": null
+    },
+    {
+        "instruction": "Describe an unforgettable moment",
+        "category": null
+    },
+    {
+        "instruction": "Generate a quirky simile to compare a secret to",
+        "category": null
+    },
+    {
+        "instruction": "Create a catchy phrase that illustrates the concept of global warming.",
+        "category": null
+    },
+    {
+        "instruction": "Design a logo for the \"Green Earth Society\".",
+        "category": null
+    },
+    {
+        "instruction": "Create a dialogue between two people discussing the topic of climate change.",
+        "category": null
+    },
+    {
+        "instruction": "Make a list of five reasons to recycle.",
+        "category": null
+    },
+    {
+        "instruction": "Suggest a healthy mid-morning snack.",
+        "category": null
+    },
+    {
+        "instruction": "Distinguish between the terms \"density\" and \"mass\".",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite the sentence \"He is a smart person\" in passive voice",
+        "category": null
+    },
+    {
+        "instruction": "Find a five-letter word that begins with 'd' and ends with 's'.",
+        "category": null
+    },
+    {
+        "instruction": "Let's create a story with the heading \"The Distant Adventure\". Give the first line of the story.",
+        "category": null
+    },
+    {
+        "instruction": "Generate an activity that a family can do together on a weekend.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite this sentence to make it more formal - \"I found the solution\"",
+        "category": null
+    },
+    {
+        "instruction": "Find a four-letter word that begins with 'c'.",
+        "category": null
+    },
+    {
+        "instruction": "Who was the president of the United States in 1990?",
+        "category": null
+    },
+    {
+        "instruction": "Generate a creative username for a social network.",
+        "category": null
+    },
+    {
+        "instruction": "Rewrite this sentence to make it sound more polite - \"Where is the closest store?\"",
+        "category": null
+    },
+    {
+        "instruction": "Generate a two-player game that can be played with paper and pencil.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the difference between an artificial neural network and a GPT model.",
+        "category": null
+    },
+    {
+        "instruction": "Write an imaginary conversation between a customer and the customer service assistant",
+        "category": null
+    },
+    {
+        "instruction": "Identify 5 key parameters that should be considered when constructing a deep learning system.",
+        "category": null
+    },
+    {
+        "instruction": "Create a chart that compares the benefits and drawbacks of using a variety of web-based learning systems",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+        "category": null
+    },
+    {
+        "instruction": "Identify and explain 3 ethical considerations when designing a computer-based education system",
+        "category": null
+    },
+    {
+        "instruction": "Generate an acronym to represent the following concept: \u201cThe process of using deep learning algorithms to classify and differentiate between data points in a given dataset.\u201d",
+        "category": null
+    },
+    {
+        "instruction": "Create a poem from the following words: sunset, mask, distant",
+        "category": null
+    },
+    {
+        "instruction": "Name 10 professions and explain how deep learning can be beneficial to them",
+        "category": null
+    },
+    {
+        "instruction": "Describe a story that could be used to demonstrate the importance of data privacy",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence using the phrase \"the wind blew\".",
+        "category": null
+    },
+    {
+        "instruction": "Name a famous work of art.",
+        "category": null
+    },
+    {
+        "instruction": "Generate a sentence that begins with the phrase \"She had a dream\".",
+        "category": null
+    },
+    {
+        "instruction": "Assemble a list of adjectives to describe someone's voice",
+        "category": null
+    },
+    {
+        "instruction": "Describe one creative activity",
+        "category": null
+    },
+    {
+        "instruction": "Please suggest a few books for a 11 year old kid",
+        "category": null
+    },
+    {
+        "instruction": "Create a list of five ingredients needed to bake a cake",
+        "category": null
+    },
+    {
+        "instruction": "Describe one traditional Indian festival",
+        "category": null
+    },
+    {
+        "instruction": "What is the meaning of the proverb 'Slow and steady wins the race'?",
+        "category": null
+    },
+    {
+        "instruction": "Tell me a story with a moral",
+        "category": null
+    },
+    {
+        "instruction": "How can someone save money while on vacation?",
+        "category": null
+    },
+    {
+        "instruction": "Compose a poem on the theme of autumn.",
+        "category": null
+    },
+    {
+        "instruction": "List three facts about the element Sodium.",
+        "category": null
+    },
+    {
+        "instruction": "Describe how the sea looks like when you are standing on the beach.",
+        "category": null
+    },
+    {
+        "instruction": "Explain how data can be collected.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the differences between synthetic and natural fabrics.",
+        "category": null
+    },
+    {
+        "instruction": "Spell the world \"pneumonia\"",
+        "category": null
+    },
+    {
+        "instruction": "Describe the primary colors.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the difference between a codon and an amino acid.",
+        "category": null
+    },
+    {
+        "instruction": "Describe the benefits of taking tennis lessons.",
+        "category": null
+    },
+    {
+        "instruction": "Give your opinion about the new Tesla Model Y.",
+        "category": null
+    },
+    {
+        "instruction": "Write the title of a book starting with the following three words: \"cat, river, house\"",
+        "category": null
+    },
+    {
+        "instruction": "List the five most important things to remember when writing an essay.",
+        "category": null
+    },
+    {
+        "instruction": "Write a horror story using the following words in the story: flashlight, skeleton, darkness.",
+        "category": null
+    },
+    {
+        "instruction": "Create an analogy that shows how the legal system works",
+        "category": null
+    },
+    {
+        "instruction": "Given the news headline, \"New Chinese Economy Boom,\" write the opening of the article.",
+        "category": null
+    },
+    {
+        "instruction": "Briefly describe the culture of the Maasai tribe.",
+        "category": null
+    },
+    {
+        "instruction": "Provide three adjectives to describe a tree.",
+        "category": null
+    },
+    {
+        "instruction": "Write a short story involving a time machine.",
+        "category": null
+    },
+    {
+        "instruction": "Explain the concept of empathy t

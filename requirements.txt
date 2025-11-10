@@ -1,0 +1,14 @@
+autogen==0.8.1
+datasets==2.16.1
+huggingface-hub==0.27.1
+jaxtyping==0.2.38
+litellm==1.61.3
+matplotlib==3.10.0
+numpy==1.26.4
+openai==1.63.0
+pydantic==2.10.6
+seaborn==0.13.2
+scikit-learn==1.6.1
+torch==2.5.1
+transformers==4.50.2
+vllm==0.7.0

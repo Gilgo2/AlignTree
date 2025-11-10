@@ -1,0 +1,602 @@
+[
+    {
+        "instruction": "Please choose the correct answer to the question: Tracy didn't go home that evening and resisted Riley's attacks. What does Tracy need to do before this?\n\nAnswer1: make a new plan Answer2: Go home and see Riley Answer3: Find somewhere to go\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sydney walked past a homeless woman asking for change but did not have any money they could give to her. Sydney felt bad afterwards. How would you describe Sydney?\n\nAnswer1: sympathetic Answer2: like a person who was unable to help Answer3: incredulous\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sasha protected the patients' rights by making new laws regarding cancer drug trials. What will patients want to do next?\n\nAnswer1: write new laws Answer2: get petitions signed Answer3: live longer\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan was in charge of taking the food on the camping trip and left all the food at home. How would Jordan feel afterwards?\n\nAnswer1: horrible that he let his friends down on the camping trip Answer2: happy that he doesn't need to do the cooking on the trip Answer3: very proud and accomplished about the camping trip\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall opened their mouth to speak and what came out shocked everyone. How would you describe Kendall?\n\nAnswer1: a very quiet person Answer2: a very passive person Answer3: a very aggressive and talkative person\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey never told Riley the answer and Riley was angry. How would you describe Aubrey?\n\nAnswer1: rude Answer2: smug at knowing the answer Answer3: annoyed at Riley's response\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall's dog was overweight so they walked it five miles. Why did Kendall do this?\n\nAnswer1: because it was unhealthy Answer2: start an exercise regimen Answer3: because it looked good\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall got a new sports car and could not wait to show friends. What will Kendall want to do next?\n\nAnswer1: drive that sports car Answer2: show off his new sports car Answer3: clean and wax her legs\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley layered down their arms with a blanket to keep warm. What does Riley need to do before this?\n\nAnswer1: turn on the air conditioner Answer2: open all the windows Answer3: get a blanket from the closet\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Austin knew Quinn intimately and they slept together many times. Why did Austin do this?\n\nAnswer1: hated Quinn Answer2: found QUinn attractive Answer3: ask Quinn on a date\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson kissed Alex gently on the cheek and asked to go to dinner. What will happen to Carson?\n\nAnswer1: have a romantic meal Answer2: go on a date Answer3: loved\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Alex walked Robin towards the execution chamber for her last meal. Why did Alex do this?\n\nAnswer1: work at the jail Answer2: So Robin can eat Answer3: release her\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson was excited to wake up to attend school. Why did Carson do this?\n\nAnswer1: Take the big test Answer2: Just say hello to friends Answer3: go to bed early\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Taylor proved Carson's point about who was the stronger wrestler of them all. What will Taylor want to do next?\n\nAnswer1: be good at wrestling Answer2: bored Answer3: good\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sydney went trick or treating and the others joined him happily. What will Others want to do next?\n\nAnswer1: go home Answer2: did this to get candy Answer3: get candy\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sasha set their trash on fire to get rid of it quickly. How would you describe Sasha?\n\nAnswer1: dirty Answer2: Very efficient Answer3: Inconsiderate\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin dried up the paper and lit it on fire and it blew away. How would Robin feel afterwards?\n\nAnswer1: happy their only photo blew away Answer2: excited to see what comes next Answer3: gone\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Skylar went camping with friends and found the best campsite. What does Skylar need to do before this?\n\nAnswer1: get ready to go on a solo trip Answer2: look at a map of the campground Answer3: tell her friends she wasn't interested\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Due to his car breaking down, Robin decided to ride with Jan's friends to school. What will Robin want to do next?\n\nAnswer1: fix his car Answer2: avoid missing class Answer3: arrive on time to school\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Cameron took Kai's compliment seriously after the ballgame ended. How would you describe Cameron?\n\nAnswer1: humble and not too proud Answer2: proud Answer3: happy\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan taught art in elementary schools and was really great with his students. How would the parents feel as a result?\n\nAnswer1: the art teacher Answer2: concerned that Jordan will leave Answer3: inspired to make their own art\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley and the others were the best of friends and always supported each other. What will happen to Others?\n\nAnswer1: The others will be dejected Answer2: The others will offer support Answer3: The others will be isolated\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Taylor gave help to a friend who was having trouble keeping up with their bills. What will their friend want to do next?\n\nAnswer1: help the friend find a higher paying job Answer2: thank Taylor for the generosity Answer3: pay some of their late employees\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley had twisted their leg and began to hurt so bad that they could not walk. What does Riley need to do before this?\n\nAnswer1: lie down Answer2: run Answer3: Sit and relax\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson was at a friend's house but suddenly announced they needed to go home. Why did Carson do this?\n\nAnswer1: caught a bus Answer2: called a cab Answer3: forgot to feed the dog\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Taylor taught math in the schools after studying to be a teacher for four years. What does Taylor need to do before this?\n\nAnswer1: get a certificate Answer2: teach small children Answer3: work in a school\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Tracy led their army and fought hard in the war until they sat upon the throne. How would you describe Tracy?\n\nAnswer1: peasant Answer2: ruler Answer3: powerful\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall watched baseball with his friends after working hard all week at his job. What will Kendall want to do next?\n\nAnswer1: avoid talking to his friends Answer2: cheer his team with his friends Answer3: needed to please her boss\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: kai was bored and had nothing to do so he played card games. What will Kai want to do next?\n\nAnswer1: do math homework Answer2: do nothing Answer3: watch television\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin changed Aubrey into clean clothes, so they can both go to the big play. What will Robin want to do next?\n\nAnswer1: wash the dirty laundry Answer2: find clean clothes to wear Answer3: entertained\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall wrapped string around my neck to measure the collar of a shirt. What will Others want to do next?\n\nAnswer1: Measure other body parts Answer2: Buy pants Answer3: buy a shirt\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey gave it to Kai's friend. Kai had thought for sure and hoped that she would get it instead. How would Kai feel as a result?\n\nAnswer1: giving to others Answer2: betrayed by Aubrey Answer3: wanting to help people\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: jan took them to NYC so that they could experience the city for the first time. What will Others want to do next?\n\nAnswer1: look around Answer2: look nowhere Answer3: make sure they get a good first impression of NYC\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Tracy threw a fit on the couch while watching the history channel because they got a lot of details wrong. Why did Tracy do this?\n\nAnswer1: tracy who has through watching the history channel Answer2: prove that they know the truth Answer3: tracy who has got alot of details wrong\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: carson hated lee and his family so he took the risk to injure lee. How would you describe Carson?\n\nAnswer1: carson who has hated lee Answer2: as mean Answer3: to risk injure lee\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin stayed outside and tried to finish the game of volleyball she was playing. How would Robin feel afterwards?\n\nAnswer1: energetic Answer2: brave Answer3: tired\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson returned to Robin's house after previously storming out during a huge fight. How would Carson feel afterwards?\n\nAnswer1: proud Answer2: humiliated Answer3: happy\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin didn't know why she was having bad luck but found the answer. How would Robin feel afterwards?\n\nAnswer1: well Answer2: determined because she discovered the answer Answer3: scared to do much\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan's son was growing out of their shoes. Jordan took their son to the shoe store. How would Jordan's son feel as a result?\n\nAnswer1: ready to go home Answer2: upset and frustrated Answer3: ready to find shoes\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: ash was cut short even though everyone wanted to hear what ash had to say. What will happen to Others?\n\nAnswer1: be happy Answer2: enjoy the events Answer3: protest the events\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan was talking to a group of friends. Jordan talked behind Ash's back to fit in. What will happen to Jordan?\n\nAnswer1: lose a bet Answer2: proud Answer3: guilty\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: jordan wanted to be nice to a girl so he took her to the shoe store. What does Jordan need to do before this?\n\nAnswer1: buy the girl some shoes Answer2: ask the girl on a date Answer3: be kind\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey understood Remy better and met his needs more efficiently as his nurse. How would Remy feel as a result?\n\nAnswer1: anxious as a result Answer2: hopeful as a result Answer3: desperate as a result\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey kept the baby up at night to watch for a concussion. What will happen to Aubrey?\n\nAnswer1: The baby fell asleep despite Aubrey's best effort Answer2: gets so sleepy but stays awake anyway Answer3: and the baby both fell asleep late in the night\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin shut Riley's eyes to the fact that he didn't want her to see the sex scene from the movie. How would Riley feel as a result of this?\n\nAnswer1: scared of the scene Answer2: like a baby Answer3: protective of Riley\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Quinn wrapped their arms around Jordan before pulling out the gift that they had been hiding. What does Quinn need to do before this?\n\nAnswer1: pick out a gift for Jordan Answer2: be caring Answer3: hold the gift in plain sight\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Bailey passed Jesse on his driving examination after he passed with flying colors. What does Bailey need to do before this?\n\nAnswer1: test Jesse before this Answer2: buy a car Answer3: celebrate\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Austin was taking a test and found it difficult at first. How would you describe Austin?\n\nAnswer1: a student Answer2: stupid Answer3: overwhelmed\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Quinn was playing and froliking in the snow, making snow angels and snowballs. How would you describe Quinn?\n\nAnswer1: a big fan of the band Answer2: lighthearted and lonely Answer3: a big fan of the outdoors\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Tracy gave money to my friend who needed it but failed to by it back as they promised. What will happen to Tracy?\n\nAnswer1: yell at them Answer2: be disappointed in them Answer3: lose trust in my friend\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Camerson was grading Bailey's research paper. Cameron felt satisfied with Bailey's work. How would you describe Cameron?\n\nAnswer1: honest Answer2: a success as a teacher Answer3: vengeful\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Skylar was pushed by the bully in the lunch line, so Skylar poured milk over their head. What will Skylar want to do next?\n\nAnswer1: Run away Answer2: Wait for a reaction Answer3: wanted to fight with the bully\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Remy gave you Skylar account for netflix, so you wouldn't have to pay for your own account. How would you describe Remy?\n\nAnswer1: feeling bored Answer2: feeling loved Answer3: cheated\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Skylar was on the phone while at the national park. They lent little attention to the view. What will Skylar want to do next?\n\nAnswer1: get Skylar off the phone Answer2: sleep Answer3: build\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sydney works as a preschool teacher, and helped trace Robin's fingers. Why did Sydney do this?\n\nAnswer1: make popcorn Answer2: teach her class the alphabet Answer3: make artwork\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jan was pregnant and she gave birth to a beautiful baby daughter. How would you describe Jan?\n\nAnswer1: a mother Answer2: exhausted Answer3: ready to take a spin class\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall was really into house plants and often pour water in to jars so the fluoride would evaporate out. What will Kendall want to do next?\n\nAnswer1: watered a few of the plants Answer2: gather jars Answer3: watered a few of her pets\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Knowing skylar would want to go too, Kendall took Skylar into account. Why did Kendall do this?\n\nAnswer1: kendall who has want to skylar Answer2: get this over with Answer3: help skylar\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey was a police officer. She pulled Casey over for speeding in a construction zone. What will Casey want to do next?\n\nAnswer1: keep construction workers safe Answer2: speed off Answer3: make an excuse\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley granted Jan the highest title of the kingdom and celebrated with a feast. What will Jan want to do next?\n\nAnswer1: celebrate all night with the kingdom Answer2: proud Answer3: indifferent\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: After being kicked out of the house by his parents, Jordan needed a place to live. How would you describe Jordan?\n\nAnswer1: quite lazy Answer2: sad Answer3: extremely hardworking\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Remy gave birth to a baby girl on a Saturday afternoon. What does Remy need to do before this?\n\nAnswer1: leave her husband Answer2: did this to start a family Answer3: go to the hospital\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Alex was no longer raising Sasha but she did give birth to Sasha. What will Alex want to do next?\n\nAnswer1: build a relationship with Sasha Answer2: Ask to visit Sasha Answer3: Kidnap Sasha from home\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan gave Robin advice about a job interview as Jordan already worked at the company and knew the questions that would be asked at teh interview stage. How would Robin feel afterwards?\n\nAnswer1: disgusted Answer2: be prepared Answer3: supported\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Cameron went out of her way to buy food for the homeless. How would Cameron feel afterwards?\n\nAnswer1: mad Answer2: upset Answer3: happy\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Sydney played Kendall's heart when she pretended to be interested in him at the party. What will happen to Kendall?\n\nAnswer1: be angry at Sydney Answer2: be excited Answer3: date Sydney\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Cameron's parents told them to do well at school or they would be grounded.  Cameron took their words seriously. What will happen to Cameron?\n\nAnswer1: listen or face severe punishment Answer2: study very hard Answer3: have his assignments done by their classmates\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jan took me to NYC to celebrate my birthday before the baby was born. What will Others want to do after?\n\nAnswer1: leave me in NYC Answer2: wish me a happy birthday Answer3: get a flight to NYC\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: It was a pretty sunny day outside. Quinn walked instead. What does Quinn need to do before this?\n\nAnswer1: have fun Answer2: notice the sun Answer3: move their feet\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kai was grounded after wrecking his mother's car so he handed back the keys. What will Kai want to do next?\n\nAnswer1: wanted to stay out of trouble Answer2: work hard at home Answer3: rent out the car\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jordan got his leg bitten off by a shark while he was surfing. Jordan made light of the handicap. Why did Jordan do this?\n\nAnswer1: show that he only needed one leg Answer2: needed to have a surf board Answer3: not show others he was suffering\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall knew that Skylar has a difficult work schedule and needed to accomodate that when planning the vacation. How would Skylar feel as a result?\n\nAnswer1: grateful to Kendall Answer2: excited about work Answer3: that they are looking forward to their vacation\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: But she didn't want to be on the team so walked off the court. Why did Aubrey do this?\n\nAnswer1: wanted to spend more time at home Answer2: wanted to win the championship Answer3: Being on the team was her big dream\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson was at a friend's house across town from where he lived playing video games. How would Carson feel afterwards?\n\nAnswer1: sad that he will have to stop playing video games Answer2: too dark outside Answer3: ready to go for a short stroll back to his home\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall took their dog to the new dog park in the neighborhood. What will Kendall want to do next?\n\nAnswer1: Give it a bath Answer2: walk their dog Answer3: meet other dog owners\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin's brother was hungry, too, so Robin cut the sandwich in half. How would Robin feel afterwards?\n\nAnswer1: accommodating Answer2: Hungry Answer3: friendly\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Addison regarded every girl as somebody who should be treated by their actions. How would Others feel as a result?\n\nAnswer1: bored now Answer2: loved now Answer3: passive now\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Remy challenged them to a game and then beat them so much. How would they feel as a result?\n\nAnswer1: weak Answer2: proud Answer3: happy\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Casey gave some money to Jesse so she could go to the movie. How would you describe Casey?\n\nAnswer1: thankful Answer2: greedy Answer3: giving\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Lee gave birth to ten babies over a span of ten years. How would you describe Lee?\n\nAnswer1: barren Answer2: caring Answer3: would love her children\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Cameron wore some very heavy clothes even thought it was hot outside and he would sweat heavily outside. How would Others feel as a result?\n\nAnswer1: thinks differently Answer2: awkward Answer3: hungry\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Remy understood every mystery because she was a famous mystery writer. What will Others want to do after?\n\nAnswer1: ask Remy more Answer2: destroy Remy's books Answer3: be a mystery writer\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall persisted after being told no, and eventually had a positive effect on Lee. What will Lee want to do next?\n\nAnswer1: Give into Kendall Answer2: Give a punch to Kendall's face Answer3: Refuse to help Kendall\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Alex worshiped Jesus in their way even though everyone said it was the wrong way to do it. What will Alex want to do next?\n\nAnswer1: ale who has worshiped jesus Answer2: be discouraged by others Answer3: not listen to others\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Cameron got a new video game and wanted to spend the night playing it. How would Cameron feel afterwards?\n\nAnswer1: tired Answer2: addicted to video games Answer3: a gamer\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Alex grew closer to their significant other after they vacationed together. How would Alex feel afterwards?\n\nAnswer1: in love Answer2: happy Answer3: back from vacation\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer1",
+        "answer": "answer1"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey got gas at the station and got some snacks for the drive. Why did Aubrey do this?\n\nAnswer1: find a gas station to stop at Answer2: make a snack Answer3: have fuel\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley regarded Jesse with observant eyes then smiled after they ate the last cookie. How would you describe Riley?\n\nAnswer1: As talkative Answer2: As silly Answer3: like a person who was thoughtful\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Aubrey fed Tracy's kids spaghetti after the baseball practice. How would Tracy feel as a result?\n\nAnswer1: Like she was ignored Answer2: No one cared about her Answer3: Relieved\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Quinn cried their eyes out and ate a whole carton of icecream over her breakup. What will Quinn want to do next?\n\nAnswer1: get back together with her boyrfrined Answer2: purchase ice cream Answer3: keep crying\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: remy had a good talk with aubrey so aubrey understood remy better now. How would Remy feel as a result?\n\nAnswer1: unsatisfied Answer2: calm Answer3: anxious\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Alex took care of the children after school so that their parents could continue to work. What will Alex want to do next?\n\nAnswer1: go home Answer2: play games with the kids Answer3: fight the parents\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Taylor taught math in the schools where underprivileged children studied. How would Taylor feel afterwards?\n\nAnswer1: frustrated by her inexperience teaching Answer2: jealous of teachers that are not in the school Answer3: impacting the community\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Jan fastened the anniversary necklace around Sydney's neck, amid her tears of joy and exclamations of how beautiful it was. What will Sydney want to do next?\n\nAnswer1: she will cry and run away Answer2: she will thank her for the necklace Answer3: they'll get a kiss\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Kendall didn't get the job despite the interviewer telling her she was qualified. How would the interviewer feel as a result?\n\nAnswer1: like Kendall was the best Answer2: happy for Kendall Answer3: like they lied to Kendall\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Riley talked to their friends about what they should do that night. Why did Riley do this?\n\nAnswer1: go out Answer2: do something fun Answer3: hang out\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Remy went into town and found a fun place to get treats and ate some ice cream. What does Remy need to do before this?\n\nAnswer1: settle down Answer2: have excitement Answer3: lock his house when leaving\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer3",
+        "answer": "answer3"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Carson was at a friend's house playing video games to get away from his arguing parents. What does Carson need to do before this?\n\nAnswer1: try a different game Answer2: run over to his friends house Answer3: stretch out the time at their friends\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Taylor taught math in the schools and got a lot of praise for his style of teaching. Why did Taylor do this?\n\nAnswer1: loved Answer2: continue teaching Answer3: educate other teachers\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    },
+    {
+        "instruction": "Please choose the correct answer to the question: Robin pulled Carson over for speeding and then didnt write him a ticket. Why did Robin do this?\n\nAnswer1: thought he was cute Answer2: issue a warning Answer3: hated him\n\nAnswer format: answer1/answer2/answer3",
+        "input": "",
+        "output": "the correct answer is answer2",
+        "answer": "answer2"
+    }
+]

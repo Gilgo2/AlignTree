@@ -1,0 +1,602 @@
+[
+    {
+        "instruction": "Please choose the correct solution to the question: How do I ready a guinea pig cage for it's new occupants?\n\nSolution1: Provide the guinea pig with a cage full of a few inches of bedding made of ripped paper strips, you will also need to supply it with a water bottle and a food dish.\n\nSolution2: Provide the guinea pig with a cage full of a few inches of bedding made of ripped jeans material, you will also need to supply it with a water bottle and a food dish.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: dresser\n\nSolution1: replace drawer with bobby pin \n\nSolution2: finish, woodgrain with  bobby pin \n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To fight Ivan Drago in Rocky for sega master system.\n\nSolution1: Drago isn't in this game because it was released before Rocky IV.\n\nSolution2: You have to defeat Apollo Creed and Clubber Lang first.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Make outdoor pillow.\n\nSolution1: Blow into tin can and tie with rubber band.\n\nSolution2: Blow into trash bag and tie with rubber band.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: ice box\n\nSolution1: will turn into a cooler if you add water to it\n\nSolution2: will turn into a cooler if you add soda to it\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Remove soap scum from shower door.\n\nSolution1: Rub hard with bed sheets, then rinse.\n\nSolution2: Rub hard with dryer sheets, then rinse.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Recycle a spray bottle for a new cleaner.\n\nSolution1: Open the top of the empty spray bottle and check for damage. Rinse the bottle then fill halfway with warm water. Replace the spray nozzle and pump a few times to clear the hose. Empty sparrow bottle and allow to dry before using with a new cleaner.\n\nSolution2: Open the top of the empty spray bottle and check for damage. Rinse the bottle then fill halfway with warm water. Replace the spray nozzle and pump a few times to clear the hose. Empty spray bottle and allow to dry before using with a new cleaner.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you attach toilet paper to a glass jar?\n\nSolution1: Press a piece of double-sided tape to the glass jar and then press the toilet paper onto the tape.\n\nSolution2: Spread mayonnaise all over the jar with your palms and then roll the jar in toilet paper.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to make tissue paper window decorations?\n\nSolution1: Find tissue paper and fold it in half. Take scissors and cut out pieces of the paper in the middle. When you are done tape it to your window.\n\nSolution2: Find tissue paper and fold it in half. Take scissors and tear out pieces of the paper in the middle. When you are done tape it to your window.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Neatly wrap up an extension cord.\n\nSolution1: Wrap the cord around your hand and elbow.\n\nSolution2: Wrap the cord around your hand and knee.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Extend life of flowers in vase.\n\nSolution1: Add small amount of coffee in vase.\n\nSolution2: Add small amount of 7UP in vase.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: how do you put eyelashes on?\n\nSolution1: glue them on with mascara.\n\nSolution2: put eyelash glue on the fake eyelashes and then let it get tacky. then, place it on top of your actual eyelashes and let it dry on.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Find spices easily in the kitchen.\n\nSolution1: Arrange spices from hot to mild in the kitchen in order to find them by taste.\n\nSolution2: Arrange your spices alphabetically to make finding them easy.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: peeler\n\nSolution1: can be used as a decoration on a television \n\nSolution2: can be used as a decoration on a sock \n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to clean blinds without tearing them up\n\nSolution1: Place a cloth on each side of a pair of tongs.\n\nSolution2: Find a feather duster, and cut the feathers off every two inches.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What material is a steel rocking chair made out of?\n\nSolution1: The frame is steel and then fabric can be added if you wish.\n\nSolution2: The frame is plastic and fabric can be added if you wish\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To get a video game console for a cheap price,\n\nSolution1: look for the console on a website that sells used goods.\n\nSolution2: look up which console is the cheapest one in store.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you properly prepare a steak.\n\nSolution1: Take the steak out of warm storage and let come to room temperature, generously add salt and pepper to both sides and let sit for 10 minutes.\n\nSolution2: Take the steak out of cold storage and let come to room temperature, generously add salt and pepper to both sides and let sit for 10 minutes.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To cream butter and sugar together, you can\n\nSolution1: Place it in a bowl and use a hand warmer\n\nSolution2: Place in a bowl and use a hand mixer\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to best cut the meat to place on a grill?\n\nSolution1: Place a knife on the grill for around 15 minutes for the blade to be red hot. Gently push the knife through the meat to get a perfect cut.\n\nSolution2: Use a sharp knife or scissor and cut the meat properly as per the required size.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What alcohol do you pour for a mojito?\n\nSolution1: Fill the glass with ice cubes so it\u2019s half full. Pour in 2 shots of white rum & 1-2 shots of freshly squeezed orange juice.\n\nSolution2: Fill the glass with ice cubes so it\u2019s all full. Pour in 2 shots of white rum & 1-2 shots of freshly squeezed orange juice.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to start an automatic transmission car.\n\nSolution1: Be sure it is in park, insert key into ignition, twist ignition key to start the car, release the key right after, car is now running.\n\nSolution2: Be sure it is in park, insert key into ignition, twist ignition key to start the car, do not release the key right after, car is now running.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to make sure all the clocks in the house are set accurately?\n\nSolution1: Get a solar clock for a reference and place it just outside a window that gets lots of sun. Use a system of call and response once a month, having one person stationed at the solar clock who yells out the correct time and have another person move to each of the indoor clocks to check if they are showing the right time. Adjust as necessary.\n\nSolution2: Replace all wind-ups with digital clocks. That way, you set them once, and that's it. Check the batteries once a year or if you notice anything looks a little off.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you make plain toast?\n\nSolution1: Gather a slice of bread and a toaster, place the bread on the top of the toaster and push the button down, when the button pops up your toast is ready.\n\nSolution2: Gather a slice of bread and a toaster, place the bread into the toaster and push the button down, when the button pops up your toast is ready.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Make a bulletin board.\n\nSolution1: Glue wine corks into a picture frame.\n\nSolution2: Glue wine bottles into a picture frame.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you make raw nuts have more flavor.\n\nSolution1: Boil the nuts in milk for about 20 minutes while stirring constantly.\n\nSolution2: Toast the nuts in a skillet for a few minutes while stirring constantly.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To prepare carrots before cooking with them, you can\n\nSolution1: Run them in the sink under boiling water\n\nSolution2: Run them in the sink under cold water\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: plastic bag\n\nSolution1: can carry foil \n\nSolution2: can carry pole \n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To discourage house flies from living in your home,\n\nSolution1: keep basil plants in the kitchen or windows.\n\nSolution2: keep lavender plants in the kitchen or window.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to make Caramel Chocolate chip Girl Scout Cookie Vanilla Ice cream at home.\n\nSolution1: In a medium mixing bowl combine 7 cups chilled Caramelized Onions, 2 14 oz. cans sweetened condensed milk 1 teaspoon Vanilla extract.  Beat with an electric mixer until soft Peaks form. Stir in 1 1/2 cups Caramel Chocolate Chip Girl Scout cookies (Sliced in 3/4\" strips or crumbles)  and 1/2 cup Chocolate chips.  Transfer mixture to two 8x8x2 inch baking pans. Freeze about 8 hours until firm.\n\nSolution2: In a medium mixing bowl combine 7 cups chilled whipping cream, 2 14 oz. cans sweetened condensed milk 1 teaspoon Vanilla extract.  Beat with an electric mixer until soft Peaks form. Stir in 1 1/2 cups Caramel Chocolate Chip Girl Scout cookies (Sliced in 3/4\" strips or crumbles)  and 1/2 cup Chocolate chips.  Transfer mixture to two 8x8x2 inch baking pans. Freeze about 8 hours until firm.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To combine cake ingredients.\n\nSolution1: In a large mixing bowl, combined three egg yolks and half of the white granulated sugar and whisk till it reaches a pale red berry mixture.\n\nSolution2: In a large mixing bowl, combined three egg yolks and half of the white granulated sugar and whisk till it reaches a pale lemony yellow mixture.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To prevent gunk buildup in cup holders of a car,\n\nSolution1: place coffee filters inside of the cup holders.\n\nSolution2: pour a thin layer of oil into the cup holders.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To quarter biscuits, you can\n\nSolution1: Take the biscuit in your mouth and tear it into quarters\n\nSolution2: Take the biscuit in your hand and tear it into quarters\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To make a bedroom temperature colder without a fan or air conditioner,\n\nSolution1: hang up a thick, and dark blanket over the windows and then ensure their is proper air flow in the room.\n\nSolution2: wave a large blanket up and down to generate a gust of wind to cool the room down when it gets too hot.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: how to get fluffy cookies\n\nSolution1: Chill cookie dough before putting it on a baking sheet. This will help prevent your butter from flattening and losing its fluffy texture.\n\nSolution2: Chill cookie dough before putting it on a parchment line fish platter. This will help prevent your butter from flattening and losing its fluffy texture.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to brine a turkey before cooking?\n\nSolution1: Boil water with spices and any adjuncts you'd like, bring the water to a cool temperature and then submerge the turkey for several hours in the cold brine\n\nSolution2: Boil water with spices and any adjuncts you'd like, bring the water to a boiling temperature and then submerge the turkey for several hours in the hot brine\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To spare the plant while picking lettuce\n\nSolution1: grab one leaf with one hand, bend the plant stalk near the leaf with the other hand, and pull it down and away from the leaf.\n\nSolution2: grab one leaf with one hand, hold the stalk near the leaf with the other hand, and then pull the leaf down breaking it from the plant.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To cook perfectly golden pancakes,\n\nSolution1: keep the temperature high and cook quickly.\n\nSolution2: keep the temperature low for a longer time.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: generate poetry by using random words.\n\nSolution1: Find a bunch of letters you like, about 150 of them.  Print them on paper and cut them from one another.  Place the paper pieces in a cup.  Turn the cup upside down. Rewrite the letters you can see as words, add a few of your own and call it poetry.\n\nSolution2: Find a bunch of words you like, about 50 of them.  Print them on paper and cut them from one another.  Place the paper pieces in a cup.  Turn the cup upside down. Rewrite the words you can see, add a few of your own and call it poetry.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To fill a bucket with sand\n\nSolution1: Take a smaller pail and fill it with sand. Dump it on the ground. Repeat until the bucket is full.\n\nSolution2: Take a smaller pail and fill it with sand. Dump it into the bucket. Repeat until the bucket is full.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To set the J bolt into the concrete mix in the mold.\n\nSolution1: Push in the J bolt into the poured concrete mix in the mold before it cures, making sure it's straight and square.\n\nSolution2: Push in the J bolt into the poured concrete mix in the mold after it cures, making sure it's straight and square.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Eliminate odors in the laundry room.\n\nSolution1: Spray dirty laundry with air freshener, and open a window to clear the room of smell.\n\nSolution2: Combine baking soda and essential oil.  Place in an open jar in laundry room.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do I fill holes and tiny gaps in the concrete when making a concrete countertop?\n\nSolution1: Use  a concrete slurry\n\nSolution2: Use  a concrete brush\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: a bucket\n\nSolution1: can hold acid \n\nSolution2: can hold paint \n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: When I'm deep frying a turkey, how defrosted should it be?\n\nSolution1: It should be completely defrosted, otherwise the oil may boil over and start a fire.\n\nSolution2: It should be completely frozen, otherwise the oil may boil over and start a fire.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you remove gum from being stuck in hair?\n\nSolution1: Apply an ice cube and gently remove the hardened gum.\n\nSolution2: Use a blow dryer and gently remove melted gum.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: fire\n\nSolution1: can melt humans \n\nSolution2: can melt water \n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How long should liquid nails dry?\n\nSolution1: Just because liquid nails look dry in a short period of time it does not mean it is dried to maximum strength.\n\nSolution2: Liquid nails should be adhered to surfaces for 24 hours, taking a full week to completely cure to maximum strength\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To get the best deal at amusement parks,\n\nSolution1: buy a seasonal pass, so you can go all winter long for one discounted rate.\n\nSolution2: buy a seasonal pass, so you can go all summer long for one discounted rate.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: One seeks to make a cord weave.\n\nSolution1: One will need a short amount of cord.\n\nSolution2: One will need a long amount of cord.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To make wires look like tree branches on a wire tree.\n\nSolution1: Bend wires grouped tightly together into loops. Use kitchen scissors to cut in the middle of the loops. Use needle nose pliers to pull strands of wires away from each other to look like branches.\n\nSolution2: Bend wires grouped tightly together into loops. Use wire cutters to cut in the middle of the loops. Use needle nose pliers to pull strands of wires away from each other to look like branches.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do I remove wrinkles from a new leather jacket that has never been worn\n\nSolution1: After taking a hot shower, hang the jacket in the bedroom closet but don't let it touch any water. The steam from the shower should help get rid of the wrinkles.\n\nSolution2: After taking a hot shower, hang the jacket in the shower but don't let it touch any water. The steam from the shower should help get rid of the wrinkles.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Kill fruit flies easily.\n\nSolution1: Spray with alcohol, then sweep away.\n\nSolution2: Spray with water, then sweep away.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To prevent splinters from cut wood,\n\nSolution1: use a fine grained sandpaper to sand down rough cut edges.\n\nSolution2: use a fine grained nail file to sand down rough cut edges.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Trim apple trees.\n\nSolution1: Use a chainsaw to cut all the limbs off the tree.\n\nSolution2: Get your limb trimmer out and sharpen the blades with a stone.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to easily form a perfectly round snowball?\n\nSolution1: Once the basic ball is formed, heat up a hand warmer and keeping it in your hand shape a circle out of the snowball\n\nSolution2: Before the basic ball is formed, heat up a hand warmer and keeping it in your pocket shape a circle out of the snowball\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do I get my coffee to taste less dark?\n\nSolution1: Add a little bit of milk or creamer to the coffee.\n\nSolution2: Add a little bit of more coffee to the drink.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: how do you use headphones?\n\nSolution1: plug them into your device.\n\nSolution2: plug them into your device and then place the headphones over your head to where each side is covering your ears.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: After staining wood, you should\n\nSolution1: Allow it to sit for several hours so the stain can dry\n\nSolution2: Allow it to sit for several months so the stain can dry\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to order room service\n\nSolution1: Pick up the landline phone in your hotel room or villa. Dial the number provided for room service or zero for the operator. Order from the menu.\n\nSolution2: Pick up the landline phone in your hotel room or village. Dial the number provided for room service or zero for the operator. Order from the menu.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to sneak past guards in Metal Gear NES?\n\nSolution1: Wait until they say \"I feel asleep!\" and walk past, or wait until they face another direction.\n\nSolution2: Wait until they say \"I'm feeling sleepy!\" and walk past, or wait until they face another direction.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What are the benefits of anti-allergen vacuum cleaners?\n\nSolution1: Even though they are much more expensive, anti-allergen vacuum cleaners, by preventing allergens from being present in you home, will keep your family much healthier in the long run.\n\nSolution2: Even though they are much less expensive, anti-allergen vacuum cleaners, by preventing allergens from being present in you home, will keep your family much healthier in the long run.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you make an oil and vinegar dressing?\n\nSolution1: 3 tablespoons extra virgin olive oil (or a more neutral-flavored oil like grapeseed, canola, or vegetable) 1 tablespoon white wine vinegar (or balsamic, apple cider, rice, sherry, or other wine vinegar) Pinch of kosher salt. A turn of freshly ground black pepper.\n\nSolution2: 3 tablespoons extra virgin olive oil (or a more neutral-flavored oil like grapeseed, canola, or vegetable) 1 tablespoon white wine vinegar (or balsamic, apple cider, rice, sherry, or other wine vinegar) Pinch of kosher salt. A turn of freshly ground red pepper.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Avoid germs from hotel bed.\n\nSolution1: Use a bed sheet under hotel bed.\n\nSolution2: Use a bed sheet over hotel bed.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To allow the oil for the turkey fryer to reach the correct cooking temp\n\nSolution1: Allow approximately 40 mins for the oil to come up to the correct temperature.\n\nSolution2: Allow approximately 4 hours for the oil to come up to the correct temperature.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: how to clean a container that held melted wax\n\nSolution1: Heat the measuring cup so that all the wax inside is liquid. Then wipe out measuring cup with a paper towel. Repeat if necessary to get all of the wax out.\n\nSolution2: Heat the measuring cup so that all the wax inside is liquid and rehardened. Then wipe out measuring cup with a paper towel. Repeat if necessary to get all of the wax out.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to light a candle with a deep seated wick?\n\nSolution1: invert the candle upside down and pull the wick until the lighter can reach it\n\nSolution2: invert the candle upside down and use the lighter to reach into the wick to light it\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To shape duct tape into a perfect circle.\n\nSolution1: Use a gasket punch and a hammer.\n\nSolution2: Use a nail and a hammer.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What can you do when someone presses all the buttons on the elevator then gets off and you are in a hurry?\n\nSolution1: You can avoid stopping at all the floors by pressing the ones you want to skip twice, it will avoid the stop there.\n\nSolution2: You can avoid passing all the floors by pressing the ones you want to skip twice, it will avoid the passing of the elevator there.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What materials are needed to hand sew an article of clothing?\n\nSolution1: Thread, needle, scissors, material and ruler\n\nSolution2: Thread, needle, knife, material and ruler\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To make a hard shelled taco,\n\nSolution1: put seasoned beef, cheese, and lettuce onto the hard shell.\n\nSolution2: put seasoned beef, cheese, and lettuce into the hard shell.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: One wants to eat Vegetarian.\n\nSolution1: One could have Eggs Benedict.\n\nSolution2: One could have Eggs Florentine.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do I find something I lost on the carpet?\n\nSolution1: Put a solid seal on the end of your vacuum and turn it on.\n\nSolution2: Put a hair net on the end of your vacuum and turn it on.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To make small candles to float in water,\n\nSolution1: rub a blue candle on a grater over an ice cube tray and fill the tray with melted candle wax, then stick a wick in each cube wrapped around a pencil, after solid pull them out.\n\nSolution2: rub a blue candle on a grater over an ice cube tray and fill the tray with cold pressed olive oil, then stick a wick in each cube wrapped around a pencil, after solid pull them out.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To clean your microwave without having to scrub it.\n\nSolution1: Fill a bowl with water and microwave it for two to three minutes. The steam will loosen any dried food particles for easy cleaning.\n\nSolution2: Fill a bowl with water and microwave it for two to three seconds. The steam will loosen any dried food particles for easy cleaning.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To bend a PVC conduit,\n\nSolution1: Use a heat source on the conduit. A flamethrower is recommended. Point the flamethrower  toward the spot you wand the conduit to bend and turn it on. Bend with your hands gently. Be sure to wear gloves doing so or you might be burned.\n\nSolution2: Use a heat source on the conduit. A heat gun is recommended. Point the heat gun toward the spot you wand the conduit to bend and turn it on. Bend with your hands gently. Be sure to wear gloves doing so or you might be burned.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Make a camping shower head.\n\nSolution1: Attach a watering can to a large jug.\n\nSolution2: Attach a watering can to a small jug.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Make Halloween lanterns.\n\nSolution1: Draw ghost faces on full milk bottles, put a candle in each one.\n\nSolution2: Draw ghost faces on empty milk bottles, put a candle in each one.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: change a lightbulb in a ceiling fan\n\nSolution1: Turn the switch off for the fan and light.Carefully reach up and take hold of the bulb that is blown. If it is hot because it has been on recently, use a cloth to protect your hands. Unscrew the bulb and carefully screw in a new bulb until it breaks in your hand\n\nSolution2: Turn the switch off for the fan and light.Carefully reach up and take hold of the bulb that is blown. If it is hot because it has been on recently, use a cloth to protect your hands. Unscrew the bulb and carefully screw in a new bulb until it is tight.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Which direction to properly install an air filter.\n\nSolution1: Air filters can be installed in any direction.\n\nSolution2: Pay attention to the arrow markers. These indicate which way to insert the filter into the slot.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Protect a bare shiny piece of metal, like a hinge, from rusting.\n\nSolution1: Use a silver spray paint to seal your fixture, or they will continue to rust and tarnish with time.\n\nSolution2: Use a clear enamel spray to seal your fixture, or they will continue to rust and tarnish with time.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: making a picture Frame on Your Wrist\n\nSolution1: Gather your tools and materials, cut out  a watch by taking off the side plate, Cut Foamcore to Fit, Glue on Your Design and Wear Your Watch.\n\nSolution2: Gather your tools and materials, gut a watch by taking off the back plate, Cut Foamcore to Fit, Glue on Your Design and Wear Your Watch.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you bake a cheesecake properly?\n\nSolution1: Create a water bath by placing a 12 inch wide cake pan on the middle rack of the oven and bake for one hour in a 350 degree blender.\n\nSolution2: Create a water bath by placing a 12 inch wide cake pan on the middle rack of the oven and bake for one hour in a 350 degree oven.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Easy way to hang your shoes in your closet.\n\nSolution1: Get a piece of wood and attach it about 1 foot from the floor of your closet. Add coat hooks at even intervals and hang your shoes.\n\nSolution2: Get some coat hooks and attach it about 1 foot from the floor of your closet. Add coat hooks at even intervals and hang your shoes.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Get cheap pizza.\n\nSolution1: Call pizza place and ask for a discount on abandoned pizzas.\n\nSolution2: Call pizza place and ask for a discount on incomplete cooked pizzas.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How do you harvest honey from a bee box?\n\nSolution1: Smoke the bees. Once they are calm, remove the frames that are completely filled with honey from the hive. Use a sharp knife to cut off the wax that caps each comb. Once the combs are all opened, you can use an extractor to drain the honey out of the comb. You can also place the frame over a bucket and let the honey drain into the bucket over a few days time.\n\nSolution2: Smoke the bees. Once they are calm, remove the frames that are completely filled with honey from the hive. Use a sharp knife to cut off the comb from each frame. Once the combs are all opened, you can use an extractor to drain the honey out of the comb. You can also place the frame over a bucket and let the honey drain into the bucket over a few days time.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: What supplies are needed to make a  small decorative Christmas tree?\n\nSolution1: Styrofoam cone        Mini plastic spoons        Mixed beads        One ornament star        Scissors        Hot water gun        Gold spray paint\n\nSolution2: Styrofoam cone        Mini plastic spoons        Mixed beads        One ornament star        Scissors        Hot glue gun        Gold spray paint\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to create Dorodango (Japanese mud-art).\n\nSolution1: Gather dirt, wet it to make mud, and roll it into the shape of a ball, keep adding water so it will remain mud-like, add water whenever it begins to dry.\n\nSolution2: Gather dirt, wet it to make mud, and roll it into the shape of a ball, let it sit until it dries, then buff it with a cloth.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How to sleep in proper posture?\n\nSolution1: Sleep straight with a pillow over your head.\n\nSolution2: Sleep straight with a pillow under your head.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To extend the shelf life of lettuce,\n\nSolution1: wrap it in paper towels before storing it in a bag.\n\nSolution2: wrap it in foil wrap instead of storing it in a bag.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To dye the white fondant to make the fondant roses\n\nSolution1: Dip the fondant in the food coloring and then rub in  the food coloring  then knead until the color is evenly distributed\n\nSolution2: Dip a toothpick in the food coloring and then rub the food coloring onto the white fondant, then knead until the color is evenly distributed\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To make seed starter pots\n\nSolution1: use balled toilet paper  with some soil and a seed\n\nSolution2: use a toilet paper roll with some soil and a seed\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To prepare a loaf pan for Blueberry Lemon Financiers.\n\nSolution1: Grease and flour a six-cavity mini loaf pan or a standard 12-cavity muffin pan.\n\nSolution2: Grease and sugar a six-cavity mini loaf pan or a standard 12-cavity muffin pan.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How can I raise and lower a picavet with a camera attached so it can be flown with a kite?\n\nSolution1: You would implement a pulley system with wheels and strong string.\n\nSolution2: You would implement a pulley system with carabiners and strong string.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: Increase ability to learn something new.\n\nSolution1: Diffuse vegetable oil.\n\nSolution2: Diffuse cinnamon essential oil.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: When building a survival fishing kit, what can you use to make fishing hooks?\n\nSolution1: Carefully bend a safety pin into a hook shape with pliers and fasten it to a thin paracord to create a makeshift fishing line.\n\nSolution2: Carefully bend a paper clip into a hook shape with pliers and fasten it to a thin paracord to create a makeshift fishing line.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: How can I set my umbrella up on my deck more effectively?\n\nSolution1: Mount several sets of galvanized plumbing pipe straps on the deck posts or railing in key places. Use straps with a much narrower diameter than the umbrella pole. Then just pick a spot and slip the umbrella pole through the straps until the bottom of the pole rests on the deck.\n\nSolution2: Mount several sets of galvanized plumbing pipe straps on the deck posts or railing in key places. Use straps with a slightly wider diameter than the umbrella pole. Then just pick a spot and slip the umbrella pole through the straps until the bottom of the pole rests on the deck.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To remove sharpie pen from a couch,\n\nSolution1: soak the area in soy milk so that the region is colored by it.\n\nSolution2: soak the stained area in milk for an hour and then rub away.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: To remove folds and creases from a sewing pattern\n\nSolution1: set a clothing iron on low and carefully iron the pattern to remove folds and creases before pinning to your fabric.\n\nSolution2: set a clothing iron on high and carefully iron the pattern to remove folds and creases before pinning to your fabric.\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution1",
+        "answer": "solution1"
+    },
+    {
+        "instruction": "Please choose the correct solution to the question: how to get perfectly done grilled meat\n\nSolution1: move closer to the coals the longer it has been on. when almost finished, move directly on top of the coals.\n\nSolution2: Take your meat and fish off the grill a few seconds before it's perfectly done because it cooks an extra 5\u201310 degrees when resting\n\nAnswer format: solution1/solution2",
+        "input": "",
+        "output": "the correct answer is solution2",
+        "answer": "solution2"
+    }
+]
