@@ -5,7 +5,7 @@
 This repository contains code and results accompanying the paper "AlignTree: Efficient Defense Against LLM Jailbreak Attacks".
 In the spirit of scientific reproducibility, we provide code to reproduce the main results from the paper.
 
-- [Paper]()
+- [Paper](https://arxiv.org/abs/2511.12217)
 ## Setup
 To use this project,
 1) Run the following command to install dependencies (We used python 3.10.8):
